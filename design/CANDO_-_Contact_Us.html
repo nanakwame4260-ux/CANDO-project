@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "background": "#f8f9fb",
+        "surface-variant": "#e1e2e4",
+        "tertiary-fixed": "#ffdbcc",
+        "on-secondary-fixed-variant": "#474646",
+        "secondary-fixed": "#e5e2e1",
+        "outline-variant": "#c2c6d6",
+        "on-primary": "#ffffff",
+        "on-surface": "#191c1e",
+        "blue-hover": "#1056BD",
+        "primary": "#0051b6",
+        "surface": "#f8f9fb",
+        "on-primary-container": "#f0f2ff",
+        "on-secondary-container": "#656464",
+        "on-primary-fixed-variant": "#004398",
+        "surface-tint": "#0059c7",
+        "success-green": "#16834A",
+        "on-secondary-fixed": "#1c1b1b",
+        "surface-bright": "#f8f9fb",
+        "inverse-primary": "#afc6ff",
+        "muted-text": "#6B7280",
+        "inverse-surface": "#2e3132",
+        "on-tertiary-fixed-variant": "#7a2f00",
+        "on-secondary": "#ffffff",
+        "on-error": "#ffffff",
+        "tertiary-container": "#ba4c00",
+        "surface-container-high": "#e7e8ea",
+        "whatsapp-green": "#25D366",
+        "on-error-container": "#93000a",
+        "tertiary": "#933a00",
+        "surface-dim": "#d9dadc",
+        "secondary-container": "#e5e2e1",
+        "primary-fixed": "#d9e2ff",
+        "warning-amber": "#B7791F",
+        "on-primary-fixed": "#001a43",
+        "on-tertiary-container": "#ffefe9",
+        "primary-fixed-dim": "#afc6ff",
+        "secondary": "#5f5e5e",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-fixed": "#351000",
+        "surface-container-low": "#f3f4f6",
+        "error": "#ba1a1a",
+        "on-background": "#191c1e",
+        "inverse-on-surface": "#f0f1f3",
+        "border-grey": "#E5E7EB",
+        "outline": "#727785",
+        "secondary-fixed-dim": "#c8c6c5",
+        "pure-white": "#FFFFFF",
+        "surface-container-highest": "#e1e2e4",
+        "error-container": "#ffdad6",
+        "surface-container-lowest": "#ffffff",
+        "tertiary-fixed-dim": "#ffb693",
+        "surface-container": "#edeef0",
+        "primary-container": "#1769e0",
+        "on-surface-variant": "#424754"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter": "1rem",
+        "space-md": "1rem",
+        "space-sm": "0.5rem",
+        "space-xs": "0.25rem",
+        "margin": "1.5rem",
+        "space-lg": "1.5rem",
+        "space-xl": "2rem"
+      },
+      "fontFamily": {
+        "label-sm": [
+          "Inter"
+        ],
+        "label-lg": [
+          "Inter"
+        ],
+        "headline-lg": [
+          "Inter"
+        ],
+        "headline-lg-mobile": [
+          "Inter"
+        ],
+        "display-lg": [
+          "Inter"
+        ],
+        "headline-sm": [
+          "Inter"
+        ],
+        "headline-md": [
+          "Inter"
+        ],
+        "body-md": [
+          "Inter"
+        ],
+        "label-md": [
+          "Inter"
+        ],
+        "body-sm": [
+          "Inter"
+        ],
+        "body-lg": [
+          "Inter"
+        ],
+        "display-lg-mobile": [
+          "Inter"
+        ]
+      },
+      "fontSize": {
+        "label-sm": [
+          "11px",
+          {
+            "lineHeight": "14px",
+            "letterSpacing": "0.02em",
+            "fontWeight": "500"
+          }
+        ],
+        "label-lg": [
+          "14px",
+          {
+            "lineHeight": "20px",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-lg": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.015em",
+            "fontWeight": "700"
+          }
+        ],
+        "headline-lg-mobile": [
+          "26px",
+          {
+            "lineHeight": "34px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "700"
+          }
+        ],
+        "display-lg": [
+          "48px",
+          {
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "headline-sm": [
+          "18px",
+          {
+            "lineHeight": "26px",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-md": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "600"
+          }
+        ],
+        "body-md": [
+          "16px",
+          {
+            "lineHeight": "24px",
+            "fontWeight": "400"
+          }
+        ],
+        "label-md": [
+          "12px",
+          {
+            "lineHeight": "16px",
+            "letterSpacing": "0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "body-sm": [
+          "14px",
+          {
+            "lineHeight": "20px",
+            "fontWeight": "400"
+          }
+        ],
+        "body-lg": [
+          "18px",
+          {
+            "lineHeight": "28px",
+            "fontWeight": "400"
+          }
+        ],
+        "display-lg-mobile": [
+          "32px",
+          {
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ]
+      }
+    }
+  }
+};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-on-surface text-pure-white px-margin"><div class="max-w-7xl mx-auto h-9 flex items-center justify-between text-label-sm font-label-sm"><div class="flex items-center gap-space-xs truncate"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">verified</span><span class="truncate">Welcome to CANDO – Your Trusted Destination for Apple Products in Ghana.</span></div><a class="hidden sm:flex items-center gap-space-xs text-pure-white hover:text-whatsapp-green transition-colors flex-shrink-0" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">chat</span><span>Need Help? Chat With Us (0257174242)</span></a></div></div><div class="bg-pure-white/95 backdrop-blur-xl"><div class="max-w-7xl mx-auto px-margin h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-shrink-0"><a class="flex items-center gap-space-sm" data-path="cando-home" href="#"><img alt="CANDO Tech Logo with Blue Swoosh" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBZMYZBPGynSKfF1HrRxlOoec-19UqrphObvPQjqeDvgK79aZZVMPPYPLd-JYtggVqsslG0qQWIGkdhMpNbG8BHKCn54HZaulSFagPu3rpCvZXe_OIR4nJqFwacmiHNfBSBKeiPVe1qGB_LNfP4q2gtUO7ovPN2o8z-XnAQg6P4NKy6Gt6tuhTcHWe33-V1jJfV7ZfKa65KolZ2fOhxQPaLinXOfo8MrsRHgg7dTwddTqEpMF2FkpTUpqg"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none font-bold">CANDO</span><span class="font-label-sm text-label-sm text-primary tracking-wide leading-none mt-0.5">BUY. SWAP. UPGRADE.</span></div></a></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-shop-products" href="#">Shop</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-iphones" href="#">iPhones</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-apple-products" href="#">Apple Products</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-swap-your-phone" href="#">Swap Your Phone</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-installment-plans" href="#">Installment Plans</a><a class="font-label-lg text-label-lg text-primary font-bold transition-colors py-2" data-path="cando-about-us" href="#">About Us</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md flex-shrink-0"><button aria-label="Search Products" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><a aria-label="Wishlist" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cando-wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-tertiary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">2</span></a><a aria-label="Shopping Cart" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cando-shopping-cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-primary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">1</span></a><a class="hidden sm:inline-flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-colors shadow-sm" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-[116px] bg-surface min-h-[calc(100vh-116px)]"><div class="flex flex-col w-full">
+<!-- Announcement Banner -->
+<div class="w-full bg-on-surface text-pure-white px-margin py-2">
+<div class="max-w-7xl mx-auto flex items-center justify-between text-label-sm font-label-sm">
+<div class="flex items-center gap-space-xs truncate">
+<span class="material-symbols-outlined text-whatsapp-green text-[16px]">verified</span>
+<span class="truncate">Ghana's Trusted Destination for Apple Products &amp; Tech • Nationwide Delivery &amp; Hub Pickup • WhatsApp: 0257174242</span>
+</div>
+<div class="hidden md:flex items-center gap-space-md text-label-sm font-label-sm">
+<span class="flex items-center gap-1 text-surface-container-high">
+<span class="material-symbols-outlined text-[15px] text-whatsapp-green">schedule</span> Mon–Sat: 8:30 AM – 7:00 PM
+        </span>
+<a class="flex items-center gap-1 text-pure-white hover:text-whatsapp-green transition-colors" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[15px] text-whatsapp-green">chat</span> WhatsApp Helpdesk
+        </a>
+</div>
+</div>
+</div>
+<!-- Breadcrumbs Bar -->
+<section class="w-full bg-surface-container-lowest shadow-sm">
+<div class="max-w-7xl mx-auto px-margin py-3.5 flex items-center justify-between">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-label-md font-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" data-path="cando-home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Home</span>
+</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-on-surface font-semibold">Contact Us</span>
+</nav>
+<div class="hidden sm:flex items-center gap-2">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-label-sm font-label-sm bg-success-green/10 text-success-green">
+<span class="w-1.5 h-1.5 rounded-full bg-whatsapp-green mr-1.5 animate-pulse"></span>
+          Live Assistance Active
+        </span>
+</div>
+</div>
+</section>
+<!-- 1. HERO SECTION -->
+<section class="relative w-full bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-whatsapp-green/5 pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto px-margin py-12 md:py-16 lg:py-20 flex flex-col items-center text-center">
+<!-- Tag Chip -->
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed mb-6 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">support_agent</span>
+<span class="font-label-md text-label-md tracking-wider uppercase font-semibold">DIRECT GHANA CUSTOMER ASSISTANCE</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight max-w-3xl mb-4 font-bold">
+        We're Here to Help.
+      </h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed mb-8">
+        Have a question about a product, an order or one of our services? Get in touch with CANDO. Our team is ready to assist you across Ghana.
+      </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto mb-12">
+<a class="w-full sm:w-auto min-h-[48px] px-6 py-3 rounded-lg bg-whatsapp-green hover:bg-success-green text-pure-white font-label-lg text-label-lg transition-all shadow-md flex items-center justify-center gap-2 active:scale-95" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat on WhatsApp (+233 25 717 4242)</span>
+</a>
+<a class="w-full sm:w-auto min-h-[48px] px-6 py-3 rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors shadow-sm flex items-center justify-center gap-2" data-path="cando-shop-products" href="#">
+<span class="material-symbols-outlined text-[20px] text-primary">storefront</span>
+<span>Explore Products</span>
+</a>
+</div>
+<!-- Trust Badges -->
+<div class="w-full grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8 max-w-4xl">
+<div class="flex items-center justify-center sm:justify-start gap-3 p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="w-10 h-10 rounded-full bg-whatsapp-green/10 flex items-center justify-center text-whatsapp-green flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">person_check</span>
+</div>
+<div class="text-left">
+<p class="font-label-md text-label-md text-on-surface font-bold">Direct Human WhatsApp Support</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">No Automated Bots • Real Tech Reps</p>
+</div>
+</div>
+<div class="flex items-center justify-center sm:justify-start gap-3 p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div class="text-left">
+<p class="font-label-md text-label-md text-on-surface font-bold">Prompt Nationwide Response</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Mon–Sat: 8:30 AM – 7:00 PM</p>
+</div>
+</div>
+<div class="flex items-center justify-center sm:justify-start gap-3 p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div class="text-left">
+<p class="font-label-md text-label-md text-on-surface font-bold">Safe &amp; Verified Order Check</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Genuine IMEIs &amp; Transparent Terms</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. CONTACT INFORMATION CARDS (4-Column Grid) -->
+<section class="w-full py-12 md:py-16 bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1: WhatsApp Us -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between group hover:-translate-y-1 transition-all duration-200">
+<div>
+<div class="w-12 h-12 rounded-xl bg-whatsapp-green/10 text-whatsapp-green flex items-center justify-center mb-5 group-hover:bg-whatsapp-green group-hover:text-pure-white transition-colors">
+<span class="material-symbols-outlined text-[26px]">chat</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">WhatsApp Us</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 leading-relaxed">
+              Chat directly with CANDO specialists for live product photos, battery health checks, orders and fast customer support.
+            </p>
+<p class="font-headline-sm text-headline-sm text-whatsapp-green font-bold mb-6">0257174242</p>
+</div>
+<a class="w-full py-3 px-4 rounded-lg bg-whatsapp-green hover:bg-success-green text-pure-white font-label-lg text-label-lg font-semibold text-center transition-colors flex items-center justify-center gap-2" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Start WhatsApp Chat</span>
+</a>
+</div>
+<!-- Card 2: Call CANDO -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between group hover:-translate-y-1 transition-all duration-200">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-5 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">phone_in_talk</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">Call CANDO</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 leading-relaxed">
+              Reach our sales desk directly by phone for urgent stock enquiries, bulk order arrangements, and immediate phone order assistance.
+            </p>
+<p class="font-headline-sm text-headline-sm text-primary font-bold mb-6">+233 25 717 4242</p>
+</div>
+<a class="w-full py-3 px-4 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-semibold text-center transition-colors flex items-center justify-center gap-2" href="tel:+233257174242">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Now</span>
+</a>
+</div>
+<!-- Card 3: Serving Ghana -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between group hover:-translate-y-1 transition-all duration-200">
+<div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-tertiary flex items-center justify-center mb-5 group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">
+<span class="material-symbols-outlined text-[26px]">location_on</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">Serving Ghana</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 leading-relaxed">
+              Connect with CANDO from anywhere in Ghana through our online store, nationwide rider dispatch and dedicated WhatsApp enquiry desk.
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface font-bold mb-6 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">hub</span>
+<span>Accra, Kumasi &amp; Regions</span>
+</p>
+</div>
+<a class="w-full py-3 px-4 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-semibold text-center transition-colors flex items-center justify-center gap-2" href="#regional-coverage">
+<span class="material-symbols-outlined text-[18px]">map</span>
+<span>View Coverage</span>
+</a>
+</div>
+<!-- Card 4: Customer Assistance -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col justify-between group hover:-translate-y-1 transition-all duration-200">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high text-on-surface-variant flex items-center justify-center mb-5 group-hover:bg-on-surface group-hover:text-pure-white transition-colors">
+<span class="material-symbols-outlined text-[26px]">support</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">Customer Care</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 leading-relaxed">
+              Comprehensive guidance for phone swaps, installment consultations, device diagnostics, and post-purchase warranty checks.
+            </p>
+<p class="font-label-lg text-label-lg text-on-surface font-bold mb-6 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-success-green">verified</span>
+<span>Warranty &amp; Device Diagnostic</span>
+</p>
+</div>
+<a class="w-full py-3 px-4 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-semibold text-center transition-colors flex items-center justify-center gap-2" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">help</span>
+<span>Contact Support</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. MAIN CONTACT ENQUIRY SUITE (Two-Column Layout) -->
+<section class="w-full py-8 md:py-12 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT COLUMN (70%): Send Us a Message Form Card -->
+<div class="lg:col-span-8 bg-surface-container-lowest p-6 sm:p-8 lg:p-10 rounded-2xl shadow-sm">
+<div class="mb-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed mb-3">
+<span class="material-symbols-outlined text-[14px]">edit_note</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wider uppercase">Direct Enquiry Portal</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mb-2">
+              Send Us a Message
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Complete the form below to generate and send your verified enquiry directly to CANDO through WhatsApp.
+            </p>
+</div>
+<form class="space-y-6" id="candoContactForm" onsubmit="event.preventDefault(); submitToWhatsApp();">
+<!-- Row 1: Name and Phone -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2" for="fullName">
+                  Full Name <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-outline text-[20px]">person</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="fullName" oninput="updatePayloadPreview()" placeholder="e.g. Kofi Mensah" required="" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2" for="phoneNumber">
+                  Phone / WhatsApp Number <span class="text-error">*</span>
+</label>
+<div class="relative flex items-center">
+<span class="absolute left-3.5 font-label-sm text-label-sm font-bold text-on-surface-variant bg-surface-container-high px-1.5 py-0.5 rounded pointer-events-none">+233</span>
+<input class="w-full pl-16 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="phoneNumber" oninput="updatePayloadPreview()" placeholder="024 456 7890" required="" type="tel"/>
+</div>
+<div class="flex items-center gap-1.5 mt-1.5 text-label-sm font-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-whatsapp-green">sim_card</span>
+<span>MTN, Telecel, or AT mobile network accepted</span>
+</div>
+</div>
+</div>
+<!-- Row 2: Email and Enquiry Type -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2" for="emailAddress">
+                  Email Address <span class="text-outline font-normal text-label-sm">(Optional)</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-outline text-[20px]">mail</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="emailAddress" oninput="updatePayloadPreview()" placeholder="e.g. kofi.mensah@gmail.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2" for="enquiryType">
+                  Enquiry Type <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-outline text-[20px]">category</span>
+<select class="w-full pl-11 pr-10 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all appearance-none cursor-pointer" id="enquiryType" onchange="updatePayloadPreview()" required="">
+<option selected="" value="Product Enquiry">Product Enquiry (Specs, Pricing)</option>
+<option value="Order Enquiry">Order Enquiry / Verification</option>
+<option value="Delivery Question">Delivery Question / Schedule</option>
+<option value="Phone Swap / Trade-In">Phone Swap / Trade-In Valuation</option>
+<option value="Installment Enquiry">Flexible Installment Enquiry</option>
+<option value="Warranty / Returns">Warranty &amp; Device Testing</option>
+<option value="General Enquiry">General Tech Support</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-3.5 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Row 3: Subject and Optional Order Ref -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div class="sm:col-span-2">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2" for="subject">
+                  Subject <span class="text-error">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-outline text-[20px]">title</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="subject" oninput="updatePayloadPreview()" placeholder="e.g. iPhone 15 Pro Max UK Used Availability" required="" type="text" value="iPhone 15 Pro Max UK Used Availability"/>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2" for="orderRef">
+                  Order Ref <span class="text-outline font-normal text-label-sm">(Optional)</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-outline text-[20px]">receipt_long</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline" id="orderRef" oninput="updatePayloadPreview()" placeholder="#CD-8824" type="text"/>
+</div>
+</div>
+</div>
+<!-- Message multiline -->
+<div>
+<div class="flex items-center justify-between mb-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold" for="messageBody">
+                  Message <span class="text-error">*</span>
+</label>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Include model, condition &amp; specs</span>
+</div>
+<textarea class="w-full p-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all placeholder:text-outline resize-y" id="messageBody" oninput="updatePayloadPreview()" placeholder="Write your message here... e.g., Hello CANDO, please let me know if you have the UK Used iPhone 15 Pro Max in Natural Titanium with battery health above 90% in stock today. Thanks!" required="" rows="4">Hello CANDO, please let me know if you have the UK Used iPhone 15 Pro Max in Natural Titanium with battery health above 90% in stock. I would like to know the current price and delivery options for Accra.</textarea>
+</div>
+<!-- Submit Action -->
+<div class="pt-2">
+<button class="w-full min-h-[52px] py-3.5 px-6 rounded-xl bg-primary hover:bg-blue-hover text-on-primary font-label-lg text-label-lg font-bold tracking-wide transition-all shadow-md flex items-center justify-center gap-3 active:scale-98" type="submit">
+<span class="material-symbols-outlined text-[22px]">send</span>
+<span>Send Enquiry via WhatsApp</span>
+</button>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center mt-3 flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-whatsapp-green">lock</span>
+<span>Your message will be pre-formatted and ready to send in WhatsApp. Review and tap Send to connect directly with a CANDO representative.</span>
+</p>
+</div>
+<!-- Live Monospace Payload Box Preview -->
+<div class="mt-8 pt-6">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">terminal</span>
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase tracking-wider">Live WhatsApp Payload Preview</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Standard CANDO RFC Format</span>
+</div>
+<pre class="p-4 rounded-xl bg-surface-container-high text-on-surface font-mono text-[13px] leading-relaxed overflow-x-auto whitespace-pre-wrap select-all" id="payloadPreview">*CANDO GHANA - CUSTOMER ENQUIRY*
+----------------------------------------
+👤 *Customer:* Kofi Mensah
+📞 *Phone:* +233 24 456 7890
+📁 *Category:* Product Enquiry
+📋 *Subject:* iPhone 15 Pro Max UK Used Availability
+🔖 *Order Ref:* N/A
+----------------------------------------
+💬 *Message:*
+Hello CANDO, please let me know if you have the UK Used iPhone 15 Pro Max in Natural Titanium with battery health above 90% in stock. I would like to know the current price and delivery options for Accra.
+----------------------------------------
+_Generated via cando.com.gh enquiry desk_</pre>
+</div>
+</form>
+</div>
+<!-- RIGHT COLUMN (30%): Prefer WhatsApp? Dark Support Panel -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<div class="bg-on-surface text-pure-white p-6 sm:p-8 rounded-2xl shadow-xl relative overflow-hidden">
+<!-- Accent glow decoration -->
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-whatsapp-green/10 blur-2xl pointer-events-none"></div>
+<div class="absolute -left-12 -bottom-12 w-48 h-48 rounded-full bg-primary/20 blur-2xl pointer-events-none"></div>
+<div class="relative">
+<div class="flex items-center justify-between mb-4">
+<div class="w-12 h-12 rounded-xl bg-whatsapp-green flex items-center justify-center text-pure-white shadow-lg">
+<span class="material-symbols-outlined text-[26px]">chat</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-whatsapp-green/20 text-whatsapp-green font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green animate-ping"></span>
+                  Fastest Response Time
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-pure-white font-bold mb-2">
+                Prefer Instant Chat?
+              </h3>
+<p class="font-body-sm text-body-sm text-surface-variant mb-6 leading-relaxed">
+                Skip the form and start chatting immediately. Our Accra &amp; Kumasi sales specialists are active to answer questions regarding stock, send live device videos, verify battery health, and confirm dispatch timing.
+              </p>
+<!-- Official WhatsApp Badge -->
+<div class="p-4 rounded-xl bg-inverse-surface mb-6 flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-outline-variant uppercase">Official WhatsApp Line</p>
+<p class="font-headline-md text-headline-md text-pure-white font-bold tracking-wide">0257174242</p>
+</div>
+<span class="material-symbols-outlined text-[24px] text-whatsapp-green">verified</span>
+</div>
+<!-- Button -->
+<a class="w-full min-h-[48px] py-3.5 px-4 rounded-xl bg-whatsapp-green hover:bg-success-green text-pure-white font-label-lg text-label-lg font-bold tracking-wide transition-all shadow-md flex items-center justify-center gap-2 text-center active:scale-95 mb-6" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat With Us on WhatsApp</span>
+</a>
+<!-- Operating Hours Card -->
+<div class="p-4 rounded-xl bg-inverse-surface space-y-2">
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-surface-container-high font-semibold">
+<span class="material-symbols-outlined text-[16px] text-whatsapp-green">alarm</span>
+<span>Operational Hours:</span>
+</div>
+<p class="font-body-sm text-body-sm text-pure-white">
+<strong>Mon – Sat:</strong> 8:30 AM – 7:00 PM
+                </p>
+<p class="font-body-sm text-body-sm text-outline-variant">
+<strong>Sunday:</strong> Closed (Messages logged and answered Monday morning)
+                </p>
+</div>
+<!-- Quick Tip Card -->
+<div class="mt-6 p-4 rounded-xl bg-primary-container/20 text-on-primary-container flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5 flex-shrink-0">lightbulb</span>
+<p class="font-label-sm text-label-sm leading-relaxed">
+<strong class="text-pure-white">Pro Tip:</strong> For device swaps or installment enquiries, having your current phone model or preferred deposit in mind speeds up the assessment!
+                </p>
+</div>
+</div>
+</div>
+<!-- Secondary Quick Help Card -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">help_center</span>
+<span>Need Rapid Info?</span>
+</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4 leading-relaxed">
+              Explore our self-service guides for immediate valuation breakdowns and payment calculators:
+            </p>
+<div class="space-y-2">
+<a class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors group" data-path="cando-swap-your-phone" href="#">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-[18px]">swap_horiz</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Swap Valuation Guide</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors group" data-path="cando-installment-plans" href="#">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-success-green text-[18px]">payments</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Installment Calculator</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low hover:bg-surface-container-high transition-colors group" data-path="cando-about-us" href="#">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[18px]">verified</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Warranty &amp; Device Authenticity</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. "WHAT CAN WE HELP YOU WITH?" (6 Interactive Service Cards Grid) -->
+<section class="w-full py-16 bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mb-3">
+          What Can We Help You With?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Select an enquiry topic to fast-track your assistance or explore dedicated services directly with our specialists.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service 1 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">smartphone</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">1. Product Information</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Questions about iPhones, MacBooks, iPads or Apple accessories? View battery health, cycle counts, color choices, and condition tiers before buying.
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-label-lg text-label-lg font-semibold hover:text-blue-hover transition-colors" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20have%20a%20question%20about%20your%20available%20products." rel="noopener noreferrer" target="_blank">
+<span>Ask About Products</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 2 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-whatsapp-green/10 text-whatsapp-green flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">2. Order Assistance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Need help with an order enquiry, payment preferences via MTN MoMo / Telecel Cash, or double-checking in-store stock availability?
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 text-whatsapp-green font-label-lg text-label-lg font-semibold hover:text-success-green transition-colors" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20need%20assistance%20with%20an%20order." rel="noopener noreferrer" target="_blank">
+<span>Order Support</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 3 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-tertiary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">3. Delivery Questions</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Want to know about same-day delivery arrangements in Accra, Kumasi, Takoradi, or nationwide rider dispatch routes across Ghana?
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 text-tertiary font-label-lg text-label-lg font-semibold hover:text-on-tertiary-fixed-variant transition-colors" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20would%20like%20to%20enquire%20about%20delivery%20to%20my%20location." rel="noopener noreferrer" target="_blank">
+<span>Ask About Delivery</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 4 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high text-on-surface flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">swap_horizontal_circle</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">4. Phone Swapping</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Interested in exchanging your current phone? Get a fair trade-in review, accurate value estimation, and upgrade seamlessly today.
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-label-lg text-label-lg font-semibold hover:text-blue-hover transition-colors" data-path="cando-swap-your-phone" href="#">
+<span>Start a Swap Enquiry</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 5 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-success-green/10 text-success-green flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">credit_score</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">5. Installment Enquiries</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Want to discuss flexible 2, 3, 4, or 6-month installment purchasing arrangements with manageable down payments?
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 text-success-green font-label-lg text-label-lg font-semibold hover:text-whatsapp-green transition-colors" data-path="cando-installment-plans" href="#">
+<span>Ask About Installments</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Service 6 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-error-container text-error flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-2">6. Warranty &amp; Returns</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+              Need assistance with warranty coverage terms, physical device inspection protocols, or exchange policies for your purchase?
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 text-error font-label-lg text-label-lg font-semibold hover:text-on-error-container transition-colors" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20have%20a%20warranty%20or%20testing%20enquiry." rel="noopener noreferrer" target="_blank">
+<span>Contact Support</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SERVICE COVERAGE SECTION ("Connecting With Customers Across Ghana") -->
+<section class="w-full py-16 bg-surface-container-low" id="regional-coverage">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant mb-3 font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px] text-primary">public</span>
+<span>Nationwide Logistics Network</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+            Connecting With Customers Across Ghana
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-xl">
+            CANDO welcomes product and service enquiries from customers nationwide with dedicated dispatch channels.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-whatsapp-green text-[18px]">verified</span>
+<span>Doorstep &amp; Safe Hub Delivery</span>
+</div>
+</div>
+<!-- Coverage Bento Box -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+<!-- Region 1: Greater Accra -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="flex items-center gap-2.5 mb-3">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Greater Accra</h3>
+</div>
+<p class="font-label-md text-label-md text-primary font-semibold mb-2">Circle Mall Hub &amp; East Legon</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+            Same-day doorstep courier riders dispatched across Accra, Tema, Madina, Spintex, Kasoa, and surrounding districts.
+          </p>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px] text-whatsapp-green">bolt</span>
+<span>Same-Day Dispatch</span>
+</div>
+</div>
+<!-- Region 2: Ashanti Region -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="flex items-center gap-2.5 mb-3">
+<span class="w-3 h-3 rounded-full bg-tertiary"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Ashanti Region</h3>
+</div>
+<p class="font-label-md text-label-md text-tertiary font-semibold mb-2">Kumasi Adum Commercial Hub</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+            Rapid 24–48hr delivery and safe hub collection points across Adum, KNUST campus, Bantama, and greater Kumasi.
+          </p>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px] text-tertiary">schedule</span>
+<span>24–48hr Turnaround</span>
+</div>
+</div>
+<!-- Region 3: Western & Central -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="flex items-center gap-2.5 mb-3">
+<span class="w-3 h-3 rounded-full bg-success-green"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Western &amp; Central</h3>
+</div>
+<p class="font-label-md text-label-md text-success-green font-semibold mb-2">Takoradi &amp; Cape Coast</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+            Secured express parcel handover via verified commercial transit carriers to Sekondi-Takoradi, Cape Coast, and Tarkwa.
+          </p>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px] text-success-green">local_shipping</span>
+<span>Secured Courier</span>
+</div>
+</div>
+<!-- Region 4: Northern & Eastern -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="flex items-center gap-2.5 mb-3">
+<span class="w-3 h-3 rounded-full bg-warning-amber"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Northern &amp; Eastern</h3>
+</div>
+<p class="font-label-md text-label-md text-warning-amber font-semibold mb-2">Tamale, Koforidua &amp; Sunyani</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+            Nationwide parcel dispatch with direct phone confirmation and waybill tracking to all major regional capitals.
+          </p>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px] text-warning-amber">verified_user</span>
+<span>Waybill Tracking</span>
+</div>
+</div>
+</div>
+<!-- Prominent Transparency Note -->
+<div class="p-4 sm:p-5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">info</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<strong>Delivery Transparency:</strong> Delivery availability, charges, and exact courier schedules are confirmed directly with CANDO on WhatsApp before dispatch. Zero hidden fees.
+          </p>
+</div>
+<a class="flex-shrink-0 px-4 py-2 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20would%20like%20to%20confirm%20delivery%20rates%20to%20my%20town." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-whatsapp-green">chat</span>
+<span>Confirm Delivery Rate</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 6. FREQUENTLY ASKED QUESTIONS (Accordion) -->
+<section class="w-full py-16 bg-surface">
+<div class="max-w-4xl mx-auto px-margin">
+<div class="text-center mb-12">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed mb-3 font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px]">quiz</span>
+<span>Answers to Common Enquiries</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mb-2">
+          Frequently Asked Questions
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Quick answers to common questions about contacting and shopping with CANDO.
+        </p>
+</div>
+<div class="space-y-4">
+<!-- FAQ 1 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden transition-all duration-200" id="faq-item-1">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-on-surface font-bold" onclick="toggleFaq(1)" type="button">
+<span class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-primary text-[14px] font-bold flex items-center justify-center flex-shrink-0">1</span>
+<span>How can I place an order?</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq-icon-1">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-surface-container" id="faq-content-1">
+            Browse our products, add your preferred items to your cart, and proceed to checkout. Your order details will be prepared in WhatsApp for you to send directly to CANDO. We confirm stock and payment arrangements manually.
+          </div>
+</div>
+<!-- FAQ 2 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden transition-all duration-200" id="faq-item-2">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-on-surface font-bold" onclick="toggleFaq(2)" type="button">
+<span class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-primary text-[14px] font-bold flex items-center justify-center flex-shrink-0">2</span>
+<span>How do I check product availability?</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq-icon-2">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-surface-container" id="faq-content-2">
+            Contact CANDO through WhatsApp (+233 25 717 4242) with the product name and preferred condition (Brand New, UK Used, Ghana Used). Our team will provide live stock status and pictures.
+          </div>
+</div>
+<!-- FAQ 3 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden transition-all duration-200" id="faq-item-3">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-on-surface font-bold" onclick="toggleFaq(3)" type="button">
+<span class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-primary text-[14px] font-bold flex items-center justify-center flex-shrink-0">3</span>
+<span>Can I swap my current phone?</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq-icon-3">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-surface-container" id="faq-content-3">
+            Yes! You can submit a phone-swapping enquiry through our Swap Your Phone page. Our team reviews device condition, battery health, and physical specs, then confirms your trade-in top-up.
+          </div>
+</div>
+<!-- FAQ 4 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden transition-all duration-200" id="faq-item-4">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-on-surface font-bold" onclick="toggleFaq(4)" type="button">
+<span class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-primary text-[14px] font-bold flex items-center justify-center flex-shrink-0">4</span>
+<span>Does CANDO offer installment purchasing?</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq-icon-4">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-surface-container" id="faq-content-4">
+            You can contact CANDO to enquire about available installment arrangements. Terms, deposits, and repayment windows are discussed and confirmed directly with our team.
+          </div>
+</div>
+<!-- FAQ 5 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden transition-all duration-200" id="faq-item-5">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-on-surface font-bold" onclick="toggleFaq(5)" type="button">
+<span class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-primary text-[14px] font-bold flex items-center justify-center flex-shrink-0">5</span>
+<span>How do I ask about delivery?</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq-icon-5">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-surface-container" id="faq-content-5">
+            Send us your delivery location and landmark through WhatsApp. Our dispatch team will confirm the fastest delivery option and applicable courier fee.
+          </div>
+</div>
+<!-- FAQ 6 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden transition-all duration-200" id="faq-item-6">
+<button class="w-full p-5 text-left flex items-center justify-between gap-4 font-headline-sm text-headline-sm text-on-surface font-bold" onclick="toggleFaq(6)" type="button">
+<span class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-primary text-[14px] font-bold flex items-center justify-center flex-shrink-0">6</span>
+<span>How quickly does CANDO respond on WhatsApp?</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="faq-icon-6">expand_more</span>
+</button>
+<div class="hidden px-5 pb-5 pt-1 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-surface-container" id="faq-content-6">
+            During business hours (Mon–Sat 8:30 AM – 7:00 PM), our team typically responds within minutes with live diagnostic reports, IMEI checks, and order summaries.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. FULL-WIDTH CALL-TO-ACTION BANNER -->
+<section class="w-full py-16 bg-on-surface text-pure-white relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container/20 via-transparent to-whatsapp-green/20 pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto px-margin text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-inverse-surface mb-4">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-pure-white uppercase font-bold tracking-wider">Active Ghana Inventory &amp; Support</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-pure-white font-bold tracking-tight mb-4 max-w-3xl mx-auto">
+        Let's Talk About Your Next Device.
+      </h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl mx-auto mb-8 leading-relaxed">
+        Whether you're buying outright, swapping an older handset, or exploring flexible installment arrangements, CANDO is ready to help.
+      </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto min-h-[48px] px-8 py-3.5 rounded-lg bg-whatsapp-green hover:bg-success-green text-pure-white font-label-lg text-label-lg font-bold transition-all shadow-md flex items-center justify-center gap-2 active:scale-95" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat With CANDO (0257174242)</span>
+</a>
+<a class="w-full sm:w-auto min-h-[48px] px-8 py-3.5 rounded-lg bg-inverse-surface hover:bg-surface-container-highest hover:text-on-surface text-pure-white font-label-lg text-label-lg font-bold transition-colors flex items-center justify-center gap-2" data-path="cando-shop-products" href="#">
+<span class="material-symbols-outlined text-[20px] text-primary">shopping_bag</span>
+<span>Explore All Inventory</span>
+</a>
+</div>
+</div>
+</section>
+</div>
+<script>
+  function updatePayloadPreview() {
+    const fullName = document.getElementById('fullName').value.trim() || 'Kofi Mensah';
+    const rawPhone = document.getElementById('phoneNumber').value.trim() || '024 456 7890';
+    const email = document.getElementById('emailAddress').value.trim();
+    const type = document.getElementById('enquiryType').value;
+    const subject = document.getElementById('subject').value.trim() || 'Product Enquiry';
+    const orderRef = document.getElementById('orderRef').value.trim() || 'N/A';
+    const msg = document.getElementById('messageBody').value.trim() || 'Hello CANDO, please share device availability.';
+
+    const formattedPayload = 
+`*CANDO GHANA - CUSTOMER ENQUIRY*
+----------------------------------------
+👤 *Customer:* ${fullName}
+📞 *Phone:* +233 ${rawPhone.replace(/^0/, '')}
+${email ? `📧 *Email:* ${email}\n` : ''}📁 *Category:* ${type}
+📋 *Subject:* ${subject}
+🔖 *Order Ref:* ${orderRef}
+----------------------------------------
+💬 *Message:*
+${msg}
+----------------------------------------
+_Generated via cando.com.gh enquiry desk_`;
+
+    document.getElementById('payloadPreview').textContent = formattedPayload;
+  }
+
+  function submitToWhatsApp() {
+    const previewText = document.getElementById('payloadPreview').textContent;
+    const encoded = encodeURIComponent(previewText);
+    const waUrl = `https://wa.me/233257174242?text=${encoded}`;
+    window.open(waUrl, '_blank');
+  }
+
+  function toggleFaq(id) {
+    const content = document.getElementById(`faq-content-${id}`);
+    const icon = document.getElementById(`faq-icon-${id}`);
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      icon.style.transform = 'rotate(180deg)';
+    } else {
+      content.classList.add('hidden');
+      icon.style.transform = 'rotate(0deg)';
+    }
+  }
+</script></main><aside class="fixed bottom-6 right-6 z-50 flex items-center"><a aria-label="Chat with CANDO on WhatsApp" class="flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px- space-md py-3 px-4 rounded-full shadow-[0_4px_16px_rgba(17,17,17,0.18)] transition-transform hover:scale-105 active:scale-95 duration-200" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[24px]">chat</span><span class="font-label-lg text-label-lg font-semibold tracking-wide pr-1">Chat with Us</span></a></aside><footer class="w-full bg-pure-white shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CANDO Tech Logo with Blue Swoosh" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBZMYZBPGynSKfF1HrRxlOoec-19UqrphObvPQjqeDvgK79aZZVMPPYPLd-JYtggVqsslG0qQWIGkdhMpNbG8BHKCn54HZaulSFagPu3rpCvZXe_OIR4nJqFwacmiHNfBSBKeiPVe1qGB_LNfP4q2gtUO7ovPN2o8z-XnAQg6P4NKy6Gt6tuhTcHWe33-V1jJfV7ZfKa65KolZ2fOhxQPaLinXOfo8MrsRHgg7dTwddTqEpMF2FkpTUpqg"/><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">CANDO</span></div><p class="font-label-lg text-label-lg text-primary font-semibold tracking-wide">Buy. Swap. Upgrade.</p><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Ghana's independent technology destination for genuine iPhones, MacBooks, iPads, and genuine Apple accessories with trusted warranty.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="material-symbols-outlined text-whatsapp-green text-[20px]">verified_user</span><span class="font-label-sm text-label-sm text-on-surface font-medium">Verified Apple Devices &amp; Accessories</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Quick Links</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-home" href="#">Home Overview</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-shop-products" href="#">All Inventory &amp; Deals</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-iphones" href="#">iPhones (Brand New &amp; Used)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-apple-products" href="#">MacBooks, iPads &amp; Audio</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-primary font-semibold transition-colors" data-path="cando-about-us" href="#">About CANDO</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Customer Services</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-swap-your-phone" href="#">Swap Your Phone (Valuation)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-installment-plans" href="#">Flexible Installment Plans</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-contact" href="#">Contact &amp; Support Hub</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-order-tracking" href="#">Delivery &amp; Order Enquiries</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Contact &amp; Visit</h3><div class="flex flex-col gap-space-md"><a class="flex items-start gap-space-sm group" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-whatsapp-green mt-0.5 text-[20px]">chat</span><div><p class="font-label-md text-label-md text-on-surface-variant">WhatsApp &amp; Calls</p><p class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors font-semibold">+233 25 717 4242</p></div></a><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">location_on</span><div><p class="font-label-md text-label-md text-on-surface-variant">Storefront &amp; Hub</p><p class="font-body-sm text-body-sm text-on-surface">Accra &amp; Kumasi, Ghana</p></div></div><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant mt-0.5 text-[20px]">schedule</span><div><p class="font-label-md text-label-md text-on-surface-variant">Business Hours</p><p class="font-body-sm text-body-sm text-on-surface">Mon – Sat: 8:30 AM – 7:00 PM</p></div></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left"><p class="font-label-md text-label-md text-on-surface-variant">© 2026 CANDO. All Rights Reserved. Ghana's Premier Apple Destination.</p><div class="flex items-center gap-space-md text-label-md font-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-success-green">security</span>GH₵ Mobile Money &amp; Cash Accepted</span></div></div></div></footer>
+</body></html>

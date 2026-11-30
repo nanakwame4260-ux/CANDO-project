@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "background": "#f8f9fb",
+        "surface-variant": "#e1e2e4",
+        "tertiary-fixed": "#ffdbcc",
+        "on-secondary-fixed-variant": "#474646",
+        "secondary-fixed": "#e5e2e1",
+        "outline-variant": "#c2c6d6",
+        "on-primary": "#ffffff",
+        "on-surface": "#191c1e",
+        "blue-hover": "#1056BD",
+        "primary": "#0051b6",
+        "surface": "#f8f9fb",
+        "on-primary-container": "#f0f2ff",
+        "on-secondary-container": "#656464",
+        "on-primary-fixed-variant": "#004398",
+        "surface-tint": "#0059c7",
+        "success-green": "#16834A",
+        "on-secondary-fixed": "#1c1b1b",
+        "surface-bright": "#f8f9fb",
+        "inverse-primary": "#afc6ff",
+        "muted-text": "#6B7280",
+        "inverse-surface": "#2e3132",
+        "on-tertiary-fixed-variant": "#7a2f00",
+        "on-secondary": "#ffffff",
+        "on-error": "#ffffff",
+        "tertiary-container": "#ba4c00",
+        "surface-container-high": "#e7e8ea",
+        "whatsapp-green": "#25D366",
+        "on-error-container": "#93000a",
+        "tertiary": "#933a00",
+        "surface-dim": "#d9dadc",
+        "secondary-container": "#e5e2e1",
+        "primary-fixed": "#d9e2ff",
+        "warning-amber": "#B7791F",
+        "on-primary-fixed": "#001a43",
+        "on-tertiary-container": "#ffefe9",
+        "primary-fixed-dim": "#afc6ff",
+        "secondary": "#5f5e5e",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-fixed": "#351000",
+        "surface-container-low": "#f3f4f6",
+        "error": "#ba1a1a",
+        "on-background": "#191c1e",
+        "inverse-on-surface": "#f0f1f3",
+        "border-grey": "#E5E7EB",
+        "outline": "#727785",
+        "secondary-fixed-dim": "#c8c6c5",
+        "pure-white": "#FFFFFF",
+        "surface-container-highest": "#e1e2e4",
+        "error-container": "#ffdad6",
+        "surface-container-lowest": "#ffffff",
+        "tertiary-fixed-dim": "#ffb693",
+        "surface-container": "#edeef0",
+        "primary-container": "#1769e0",
+        "on-surface-variant": "#424754"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter": "1rem",
+        "space-md": "1rem",
+        "space-sm": "0.5rem",
+        "space-xs": "0.25rem",
+        "margin": "1.5rem",
+        "space-lg": "1.5rem",
+        "space-xl": "2rem"
+      },
+      "fontFamily": {
+        "label-sm": ["Inter"],
+        "label-lg": ["Inter"],
+        "headline-lg": ["Inter"],
+        "headline-lg-mobile": ["Inter"],
+        "display-lg": ["Inter"],
+        "headline-sm": ["Inter"],
+        "headline-md": ["Inter"],
+        "body-md": ["Inter"],
+        "label-md": ["Inter"],
+        "body-sm": ["Inter"],
+        "body-lg": ["Inter"],
+        "display-lg-mobile": ["Inter"]
+      },
+      "fontSize": {
+        "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+        "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+        "headline-lg-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "headline-sm": ["18px", {"lineHeight": "26px", "fontWeight": "600"}],
+        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+      }
+    }
+  }
+};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-on-surface text-pure-white px-margin"><div class="max-w-7xl mx-auto h-9 flex items-center justify-between text-label-sm font-label-sm"><div class="flex items-center gap-space-xs truncate"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">verified</span><span class="truncate">Welcome to CANDO – Your Trusted Destination for Apple Products in Ghana.</span></div><a class="hidden sm:flex items-center gap-space-xs text-pure-white hover:text-whatsapp-green transition-colors flex-shrink-0" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">chat</span><span>Need Help? Chat With Us (0257174242)</span></a></div></div><div class="bg-pure-white/95 backdrop-blur-xl"><div class="max-w-7xl mx-auto px-margin h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-shrink-0"><a class="flex items-center gap-space-sm" data-path="cando-home" href="#"><img alt="CANDO Tech Logo with Blue Swoosh" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjJ35WktjArv7R-0TTogRoEuFqH5RdtfMXaD8trqJCFc_aooA34vk4ZWE9AcWsJR7PobmZoBjw6Fi55HTdFgGQLxql662YwNUNRyKqHj-LVA0_UZKocbaSXWW6WEjFGCcyw7GPpJCm_NKRGStmGI-OTECvjX0r3liaBx1UMmS8K55UTi36hUNe2QSyWpilWg3CX5yweHdUfKoxQWJEw7VaxDRoVX1qqiY0SoefmrXNQeBZ56CYGIYm"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none font-bold">CANDO</span><span class="font-label-sm text-label-sm text-primary tracking-wide leading-none mt-0.5">BUY. SWAP. UPGRADE.</span></div></a></div><nav class="hidden xl:flex items-center gap-space-md 2xl:gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-shop-products" href="#">Shop</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-iphones" href="#">iPhones</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-apple-products" href="#">Apple Products</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-swap-your-phone" href="#">Swap Your Phone</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-installment-plans" href="#">Installment Plans</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-about-us" href="#">About Us</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-contact" href="#">Contact</a><a class="font-label-lg text-label-lg text-primary font-bold transition-colors py-2" data-path="cando-faqs" href="#">FAQs</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md flex-shrink-0"><button aria-label="Search Products" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><a aria-label="Wishlist" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cando-wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-tertiary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">2</span></a><a aria-label="Shopping Cart" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cando-shopping-cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-primary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">1</span></a><a class="hidden sm:inline-flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-colors shadow-sm" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-[116px] bg-surface min-h-[calc(100vh-116px)]"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Live Support Badge Strip -->
+<section class="w-full bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-label-md font-label-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" data-path="cando-home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Home</span>
+</a>
+<span class="text-outline">/</span>
+<span class="text-primary font-semibold">FAQs</span>
+</nav>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low text-primary text-label-sm font-label-sm uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green animate-pulse"></span>
+<span>Help &amp; Frequently Asked Questions</span>
+</div>
+</div>
+</section>
+<!-- Hero Header & Trust Matrix -->
+<section class="w-full bg-surface-container-lowest pb-space-xl">
+<div class="max-w-7xl mx-auto px-margin pt-space-md">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Hero Copy -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-lg bg-primary/10 text-primary text-label-md font-label-md">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>Ghana's Apple Support Desk</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+            Frequently Asked Questions
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Find answers to common questions about shopping with CANDO, our products, device conditions, delivery, phone swapping and installment enquiries.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-2.5 bg-whatsapp-green hover:bg-success-green text-pure-white px-5 py-3 rounded-xl font-label-lg text-label-lg shadow-sm transition-transform active:scale-95 duration-150" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Still Have Questions? Chat With Us</span>
+</a>
+<div class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-whatsapp-green text-[18px]">schedule</span>
+<span>Mon – Sat: 8:30 AM – 7:00 PM GMT</span>
+</div>
+</div>
+</div>
+<!-- Trust Badges Bento Matrix -->
+<div class="lg:col-span-5">
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<span class="font-label-lg text-label-lg font-bold text-on-surface tracking-tight">CANDO Assistance Standard</span>
+<span class="material-symbols-outlined text-primary text-[24px]">verified_user</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-pure-white flex flex-col gap-1 shadow-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">person_check</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Direct Human Assistance</span>
+<span class="font-label-sm text-label-sm text-muted-text">Zero automated bots</span>
+</div>
+<div class="p-space-sm rounded-xl bg-pure-white flex flex-col gap-1 shadow-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">bolt</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Prompt Ghana Response</span>
+<span class="font-label-sm text-label-sm text-muted-text">Accra &amp; Kumasi based</span>
+</div>
+<div class="p-space-sm rounded-xl bg-pure-white flex flex-col gap-1 shadow-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">forum</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">WhatsApp First</span>
+<span class="font-label-sm text-label-sm text-muted-text">Transparent order flow</span>
+</div>
+</div>
+<div class="px-space-md py-space-xs rounded-xl bg-pure-white flex items-center justify-between text-label-md font-label-md text-on-surface-variant">
+<span>Official WhatsApp:</span>
+<a class="text-primary font-bold hover:underline" href="https://wa.me/233257174242">+233 25 717 4242</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Search & Filtering Dock -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-5xl mx-auto px-margin flex flex-col gap-space-lg">
+<!-- Search Input Container -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full rounded-2xl bg-pure-white shadow-md transition-shadow focus-within:shadow-lg">
+<div class="absolute inset-y-0 left-0 pl-5 flex items-center pointer-events-none text-muted-text">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<input class="w-full pl-14 pr-14 py-4 rounded-2xl font-body-md text-body-md text-on-surface bg-transparent focus:outline-none placeholder:text-muted-text" id="faq-search-input" placeholder="Search for a question (e.g., battery health, swap, installment, delivery)..." type="text"/>
+<button aria-label="Clear Search" class="hidden absolute inset-y-0 right-0 pr-4 flex items-center text-muted-text hover:text-on-surface transition-colors" id="faq-clear-btn" type="button">
+<span class="material-symbols-outlined text-[22px]">cancel</span>
+</button>
+</div>
+<!-- Popular Search Tags -->
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<span class="font-label-sm text-label-sm text-muted-text font-medium">Popular searches:</span>
+<button class="faq-quick-tag px-2.5 py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-label-sm font-label-sm text-on-surface-variant transition-colors" data-query="battery health" type="button">
+            UK Used battery health
+          </button>
+<button class="faq-quick-tag px-2.5 py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-label-sm font-label-sm text-on-surface-variant transition-colors" data-query="swap" type="button">
+            phone swap process
+          </button>
+<button class="faq-quick-tag px-2.5 py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-label-sm font-label-sm text-on-surface-variant transition-colors" data-query="payment" type="button">
+            MoMo payment
+          </button>
+<button class="faq-quick-tag px-2.5 py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-label-sm font-label-sm text-on-surface-variant transition-colors" data-query="delivery" type="button">
+            Accra delivery
+          </button>
+</div>
+</div>
+<!-- Horizontal Category Filters (Pill selector) -->
+<div class="w-full overflow-x-auto pb-1 -mx-margin px-margin md:mx-0 md:px-0">
+<div class="flex items-center gap-2 min-w-max" id="category-pills">
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-primary text-pure-white font-semibold" data-category="all" type="button">
+            All Questions <span class="ml-1 opacity-80 text-label-sm font-label-sm">(29)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="products" type="button">
+            Products <span class="ml-1 opacity-80 text-label-sm font-label-sm">(4)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="conditions" type="button">
+            Device Conditions <span class="ml-1 opacity-80 text-label-sm font-label-sm">(5)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="orders" type="button">
+            Orders &amp; Payments <span class="ml-1 opacity-80 text-label-sm font-label-sm">(5)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="delivery" type="button">
+            Delivery <span class="ml-1 opacity-80 text-label-sm font-label-sm">(4)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="swapping" type="button">
+            Phone Swapping <span class="ml-1 opacity-80 text-label-sm font-label-sm">(4)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="installment" type="button">
+            Installment Plans <span class="ml-1 opacity-80 text-label-sm font-label-sm">(4)</span>
+</button>
+<button class="category-pill px-4 py-2.5 rounded-full font-label-lg text-label-lg transition-all shadow-sm bg-pure-white hover:bg-surface-container text-on-surface-variant font-medium" data-category="warranty" type="button">
+            Warranty &amp; Returns <span class="ml-1 opacity-80 text-label-sm font-label-sm">(3)</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Accordion Q&A Content Area -->
+<section class="w-full bg-surface pb-space-xl">
+<div class="max-w-5xl mx-auto px-margin flex flex-col gap-space-xl" id="faq-accordion-container">
+<!-- Live Search Status String -->
+<div class="hidden text-label-md font-label-md text-on-surface-variant px-1" id="faq-status-message">
+        Showing search results for "<span class="font-semibold text-primary" id="faq-query-term"></span>"
+      </div>
+<!-- Zero Results Card -->
+<div class="hidden flex-col items-center justify-center p-space-xl rounded-2xl bg-pure-white text-center shadow-sm" id="faq-empty-state">
+<span class="material-symbols-outlined text-[48px] text-muted-text mb-2">find_in_page</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">No questions match your search</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md mt-1 mb-space-md">
+          We couldn't find matches for your search term. Clear your search or reach out directly on WhatsApp and our team will answer you immediately.
+        </p>
+<div class="flex flex-wrap items-center justify-center gap-3">
+<button class="inline-flex items-center gap-2 bg-surface-container-low hover:bg-surface-container text-on-surface px-5 py-2.5 rounded-xl font-label-lg text-label-lg transition-colors" id="faq-reset-search-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+<span>Reset Search</span>
+</button>
+<a class="inline-flex items-center gap-2 bg-whatsapp-green hover:bg-success-green text-pure-white px-5 py-2.5 rounded-xl font-label-lg text-label-lg transition-colors" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Ask on WhatsApp (0257174242)</span>
+</a>
+</div>
+</div>
+<!-- CATEGORY A: PRODUCTS -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="products">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">devices</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Products</h2>
+<span class="font-label-sm text-label-sm text-muted-text">Inventory, availability, and Apple genuine devices</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q1 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="products" data-keywords="products sell models apple inventory iphones ipads macbooks watches airpods accessories">
+<button aria-controls="faq-ans-1" aria-expanded="true" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-1" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-primary font-semibold text-base md:text-lg transition-colors">What products does CANDO sell?</span>
+<span class="material-symbols-outlined faq-chevron text-primary transition-transform duration-300 transform rotate-180">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-1" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-100 max-h-[500px]" id="faq-ans-1">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                CANDO offers iPhones, iPads, MacBooks, Apple Watches, AirPods and selected IT products and accessories.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20products%20are%20in%20stock%20today?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q2 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="products" data-keywords="find specific iphone search shop models filter">
+<button aria-controls="faq-ans-2" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-2" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How do I find a specific iPhone?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-2" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-2">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Visit our Shop page and browse the available iPhone models. You can also use the product search and available filters.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20am%20looking%20for%20a%20specific%20iPhone%20model" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q3 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="products" data-keywords="available availability at all times stock in stock">
+<button aria-controls="faq-ans-3" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-3" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Are all products available at all times?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-3" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-3">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Product availability may change. Contact CANDO through WhatsApp to confirm whether a particular device is available.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20is%20my%20desired%20model%20available%20now?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q4 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="products" data-keywords="price pricing ghana cedis cost ghs ghc know current">
+<button aria-controls="faq-ans-4" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-4" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How do I know the price of a product?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-4" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-4">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Product prices are displayed on their respective product pages. Contact CANDO to confirm the current price and availability before ordering.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20please%20confirm%20current%20pricing" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CATEGORY B: DEVICE CONDITIONS -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="conditions">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Device Conditions</h2>
+<span class="font-label-sm text-label-sm text-muted-text">Brand New, UK Used, Ghana Used, and battery health standards</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q5 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="conditions" data-keywords="brand new mean unused sealed warranty official genuine">
+<button aria-controls="faq-ans-5" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-5" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">What does Brand New mean?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-5" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-5">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Brand New refers to devices listed as new and unused. Check the individual product description for the specific details and applicable warranty information.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20tell%20me%20more%20about%20your%20Brand%20New%20devices" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q6 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="conditions" data-keywords="uk used home used pre-owned london sourced battery condition">
+<button aria-controls="faq-ans-6" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-6" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">What does UK Used (Home Used) mean?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-6" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-6">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                UK Used (Home Used) refers to pre-owned devices sourced from the UK. Review the product listing for battery health, physical condition and other available details.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20is%20the%20exact%20state%20of%20this%20UK%20Used%20device?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q7 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="conditions" data-keywords="ghana used local pre-owned traded exchange">
+<button aria-controls="faq-ans-7" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-7" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">What does Ghana Used mean?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-7" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-7">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Ghana Used refers to pre-owned devices that have been used locally. Each listing should provide relevant information about the device's condition.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20want%20clarity%20on%20a%20Ghana%20Used%20listing" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q8 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="conditions" data-keywords="battery health check percentage maximum capacity used iphones">
+<button aria-controls="faq-ans-8" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-8" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How can I check battery health?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-8" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-8">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                For used iPhones, battery health information is displayed on the product listing when available. You can also contact CANDO for clarification.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20can%20you%20confirm%20the%20battery%20percentage%20for%20this%20phone?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q9 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="conditions" data-keywords="scratches dents cosmetic physical condition used phones screen">
+<button aria-controls="faq-ans-9" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-9" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Do used phones have scratches?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-9" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-9">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Physical condition varies between devices. Check the individual product description and available images, or request additional clarification through WhatsApp.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20can%20you%20send%20close-up%20photos%20of%20the%20phone?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CATEGORY C: ORDERS & PAYMENTS -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="orders">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Orders &amp; Payments</h2>
+<span class="font-label-sm text-label-sm text-muted-text">WhatsApp enquiry process, MoMo, cash, and confirmation</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q10 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="orders" data-keywords="place an order checkout add to cart procedure buy">
+<button aria-controls="faq-ans-10" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-10" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How do I place an order?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-10" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-10">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Browse our products, add your preferred items to the cart and proceed to checkout. Your order details will be prepared in WhatsApp for you to send to CANDO.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20would%20like%20to%20place%20an%20order" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q11 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="orders" data-keywords="website process payments credit card gateway momo online pay">
+<button aria-controls="faq-ans-11" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-11" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Does the website process payments?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-11" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-11">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                No. The website is designed for browsing products and preparing order enquiries. Payment arrangements are discussed and confirmed directly with CANDO.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20how%20do%20we%20settle%20payment?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q12 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="orders" data-keywords="pay for order mobile money momo cash transfer bank">
+<button aria-controls="faq-ans-12" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-12" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How do I pay for my order?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-12" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-12">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Contact CANDO through WhatsApp to discuss the available payment arrangements for your order.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20are%20your%20accepted%20payment%20options?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q13 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="orders" data-keywords="automatically confirmed after checkout auto approval instant confirmation">
+<button aria-controls="faq-ans-13" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-13" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Is my order automatically confirmed after checkout?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-13" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-13">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                No. Your order enquiry is submitted when you send the prepared WhatsApp message. CANDO must then review and confirm the order.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20sent%20an%20enquiry,%20is%20it%20confirmed?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q14 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="orders" data-keywords="change order modify cancel update storage color">
+<button aria-controls="faq-ans-14" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-14" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Can I change my order?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-ans-14" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-14">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Contact CANDO as soon as possible through WhatsApp to discuss any requested changes. Changes are subject to confirmation.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20would%20like%20to%20change%20something%20in%20my%20order" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CATEGORY D: DELIVERY -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="delivery">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Delivery</h2>
+<span class="font-label-sm text-label-sm text-muted-text">Nationwide shipping, dispatch timelines, Accra, Kumasi &amp; collection</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q15 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="delivery" data-keywords="deliver across ghana accra kumasi takoradi nationwide shipping outside">
+<button aria-controls="faq-ans-15" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-15" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Does CANDO deliver across Ghana?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-15" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-15">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Customers from different parts of Ghana can make delivery enquiries. Contact CANDO to confirm delivery availability for your location.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20do%20you%20deliver%20to%20my%20location?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q16 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="delivery" data-keywords="delivery cost delivery fee shipping charge courier price ghc">
+<button aria-controls="faq-ans-16" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-16" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How much does delivery cost?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-16" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-16">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Delivery charges depend on the delivery location and arrangements. CANDO will confirm the applicable fee.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20is%20the%20delivery%20fee%20to%20my%20area?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q17 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="delivery" data-keywords="how long delivery take timeframe arrival same day speed">
+<button aria-controls="faq-ans-17" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-17" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How long does delivery take?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-17" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-17">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Delivery timelines depend on the destination and delivery arrangements. Contact CANDO for an estimated timeframe.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20is%20the%20delivery%20timeframe%20for%20my%20order?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q18 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="delivery" data-keywords="arrange collection pickup store hub pickup point in-person">
+<button aria-controls="faq-ans-18" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-18" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Can I arrange collection?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-18" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-18">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Contact CANDO to enquire about available collection arrangements.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20can%20I%20pick%20up%20my%20order%20directly?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CATEGORY E: PHONE SWAPPING -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="swapping">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">swap_horiz</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Phone Swapping</h2>
+<span class="font-label-sm text-label-sm text-muted-text">Device trade-in, valuation process, top-up balance, and condition inspection</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q19 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="swapping" data-keywords="exchange old phone swap trade trade-in upgrade replace">
+<button aria-controls="faq-ans-19" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-19" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Can I exchange my old phone for another device?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-19" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-19">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                You can submit a swap enquiry through our Swap Your Phone page. CANDO will review your device details and discuss the available options.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20want%20to%20swap%20my%20phone" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q20 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="swapping" data-keywords="how is phone valued valuation assessment pricing determine model storage battery">
+<button aria-controls="faq-ans-20" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-20" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How is my old phone valued?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-20" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-20">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Device valuation depends on its model, storage, physical condition, battery health and functionality. Final valuation is determined by CANDO after assessment.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20is%20the%20estimated%20value%20of%20my%20phone?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q21 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="swapping" data-keywords="add money swapping balance difference top up cash payment extra">
+<button aria-controls="faq-ans-21" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-21" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Will I need to add money when swapping?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-21" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-21">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Depending on the devices involved, an additional payment may be required. CANDO will discuss this with you.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20how%20much%20balance%20would%20I%20add%20for%20an%20upgrade?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q22 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="swapping" data-keywords="swap damaged phone cracked screen broken faulty exchange">
+<button aria-controls="faq-ans-22" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-22" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Can I swap a damaged phone?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-22" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-22">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                You can submit an enquiry, but acceptance depends on the extent of the damage and CANDO's assessment.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20have%20a%20damaged%20device%20I%20want%20to%20swap" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CATEGORY F: INSTALLMENT PLANS -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="installment">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Installment Plans</h2>
+<span class="font-label-sm text-label-sm text-muted-text">Flexible payments, deposit rules, eligibility, and duration</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q23 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="installment" data-keywords="installment purchasing pay small small monthly payment plan">
+<button aria-controls="faq-ans-23" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-23" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Does CANDO offer installment purchasing?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-23" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-23">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                You can contact CANDO to enquire about available installment purchasing arrangements.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20am%20interested%20in%20an%20installment%20plan" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q24 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="installment" data-keywords="automatically approved instant approval credit check review">
+<button aria-controls="faq-ans-24" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-24" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Is installment purchasing automatically approved?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-24" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-24">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                No. All installment enquiries are subject to CANDO's review and confirmation.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20are%20the%20approval%20criteria%20for%20installments?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q25 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="installment" data-keywords="pay deposit initial deposit down payment upfront percentage">
+<button aria-controls="faq-ans-25" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-25" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Do I need to pay a deposit?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-25" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-25">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Deposit requirements depend on the arrangement discussed with CANDO.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20how%20much%20deposit%20is%20required?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q26 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="installment" data-keywords="how long complete payment repayment period 2 months 3 months 6 months terms">
+<button aria-controls="faq-ans-26" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-26" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">How long can I take to complete payment?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-26" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-26">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Available repayment periods and conditions are discussed directly with CANDO.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20repayment%20periods%20are%20available?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- CATEGORY G: WARRANTY & RETURNS -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="warranty">
+<div class="flex items-center gap-space-sm pb-1">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Warranty &amp; Returns</h2>
+<span class="font-label-sm text-label-sm text-muted-text">Coverage, repair support, defect handling, and replacement guidelines</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Q27 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="warranty" data-keywords="warranty guarantee coverage protection brand new used">
+<button aria-controls="faq-ans-27" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-27" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Do CANDO products come with a warranty?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-27" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-27">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Warranty coverage depends on the individual product and the terms provided by CANDO. Contact our team to confirm the applicable warranty before purchasing.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20what%20warranty%20applies%20to%20this%20item?" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q28 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="warranty" data-keywords="return product return policy refund exchange back">
+<button aria-controls="faq-ans-28" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-28" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">Can I return a product?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-28" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-28">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Returns are subject to CANDO's applicable return policy and the circumstances of the purchase. Contact our support team for assistance.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20have%20a%20question%20regarding%20returns" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Q29 -->
+<div class="faq-card bg-pure-white rounded-xl shadow-sm transition-all overflow-hidden border border-transparent" data-category="warranty" data-keywords="problem with device faulty defect troubleshooting fix help issue">
+<button aria-controls="faq-ans-29" aria-expanded="false" class="faq-trigger w-full px-space-md py-4 text-left flex items-center justify-between gap-space-md focus:outline-none transition-colors" id="faq-btn-29" type="button">
+<span class="faq-question font-headline-sm text-headline-sm text-on-surface font-semibold text-base md:text-lg transition-colors">What should I do if I experience a problem with my device?</span>
+<span class="material-symbols-outlined faq-chevron text-on-surface-variant transition-transform duration-300 transform">expand_more</span>
+</button>
+<div aria-labelledby="faq-btn-29" class="faq-content overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out opacity-0 max-h-0" id="faq-ans-29">
+<div class="px-space-md pb-space-md pt-0">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Contact CANDO through WhatsApp and provide details of the issue so our team can guide you through the next steps.
+              </p>
+<div class="mt-space-sm pt-space-xs flex items-center gap-1.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Still curious? <a class="font-semibold underline" href="https://wa.me/233257174242?text=Hello%20CANDO,%20I%20am%20experiencing%20an%20issue%20with%20my%20device" rel="noopener noreferrer" target="_blank">Ask on WhatsApp</a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Still Need Help Conversion Banner -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="rounded-3xl bg-on-surface text-pure-white p-space-lg md:p-space-xl shadow-xl relative overflow-hidden">
+<div class="absolute -right-12 -bottom-12 w-64 h-64 rounded-full bg-primary/20 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-xl text-center md:text-left">
+<div class="inline-flex items-center gap-2 self-center md:self-start px-3 py-1 rounded-full bg-pure-white/10 text-whatsapp-green text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[16px]">mark_chat_unread</span>
+<span>Fastest Support in Ghana</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-pure-white tracking-tight">
+              Didn't Find the Answer You Need?
+            </h2>
+<p class="font-body-md text-body-md text-surface-container-high leading-relaxed">
+              Our team is happy to help. Contact CANDO directly on WhatsApp and we'll assist with your device enquiry, live photo requests, or swap quotes.
+            </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm w-full md:w-auto">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-whatsapp-green hover:bg-success-green text-pure-white px-6 py-3.5 rounded-xl font-label-lg text-label-lg font-semibold shadow-md transition-all active:scale-95" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat With CANDO (+233 25 717 4242)</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-pure-white/10 hover:bg-pure-white/20 text-pure-white px-5 py-3.5 rounded-xl font-label-lg text-label-lg font-medium transition-colors" data-path="cando-contact" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span>Contact Us</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Quick Links: Explore More About CANDO -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider">Navigation Guide</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Explore More About CANDO</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Shop -->
+<a class="p-space-lg rounded-2xl bg-pure-white shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-path="cando-shop-products" href="#">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-pure-white transition-colors">
+<span class="material-symbols-outlined text-[26px]">storefront</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">Shop Products</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Explore available devices and accessories.</p>
+</div>
+</div>
+<div class="mt-space-md flex items-center gap-1 text-primary font-label-lg text-label-lg font-semibold">
+<span>Start Shopping</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Card 2: Swap Your Phone -->
+<a class="p-space-lg rounded-2xl bg-pure-white shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-path="cando-swap-your-phone" href="#">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-pure-white transition-colors">
+<span class="material-symbols-outlined text-[26px]">swap_calls</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">Swap Your Phone</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Discover how to enquire about exchanging your device.</p>
+</div>
+</div>
+<div class="mt-space-md flex items-center gap-1 text-primary font-label-lg text-label-lg font-semibold">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Card 3: Installment Plans -->
+<a class="p-space-lg rounded-2xl bg-pure-white shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-path="cando-installment-plans" href="#">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-pure-white transition-colors">
+<span class="material-symbols-outlined text-[26px]">credit_card</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">Installment Plans</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Explore installment purchasing enquiries.</p>
+</div>
+</div>
+<div class="mt-space-md flex items-center gap-1 text-primary font-label-lg text-label-lg font-semibold">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Card 4: Contact Us -->
+<a class="p-space-lg rounded-2xl bg-pure-white shadow-sm hover:shadow-md transition-all flex flex-col justify-between group" data-path="cando-contact" href="#">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-pure-white transition-colors">
+<span class="material-symbols-outlined text-[26px]">support_agent</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors">Contact Us</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Get direct assistance from our team.</p>
+</div>
+</div>
+<div class="mt-space-md flex items-center gap-1 text-primary font-label-lg text-label-lg font-semibold">
+<span>Contact CANDO</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript Engine (Search, Filter Pills & Accordions) -->
+<script>
+    (function () {
+      const searchInput = document.getElementById('faq-search-input');
+      const clearBtn = document.getElementById('faq-clear-btn');
+      const pills = document.querySelectorAll('.category-pill');
+      const faqCards = document.querySelectorAll('.faq-card');
+      const faqGroups = document.querySelectorAll('.faq-group');
+      const emptyState = document.getElementById('faq-empty-state');
+      const resetSearchBtn = document.getElementById('faq-reset-search-btn');
+      const statusMessage = document.getElementById('faq-status-message');
+      const queryTermSpan = document.getElementById('faq-query-term');
+      const quickTags = document.querySelectorAll('.faq-quick-tag');
+
+      let currentCategory = 'all';
+      let currentQuery = '';
+
+      // Helper to open accordion card
+      function openAccordion(card) {
+        const trigger = card.querySelector('.faq-trigger');
+        const content = card.querySelector('.faq-content');
+        const chevron = card.querySelector('.faq-chevron');
+        const questionText = card.querySelector('.faq-question');
+
+        if (!content) return;
+        trigger.setAttribute('aria-expanded', 'true');
+        content.classList.remove('max-h-0', 'opacity-0');
+        content.classList.add('max-h-[500px]', 'opacity-100');
+        chevron.classList.add('rotate-180', 'text-primary');
+        chevron.classList.remove('text-on-surface-variant');
+        if (questionText) {
+          questionText.classList.remove('text-on-surface');
+          questionText.classList.add('text-primary');
+        }
+        card.classList.add('shadow-md', 'border-primary/20');
+        card.classList.remove('border-transparent');
+      }
+
+      // Helper to close accordion card
+      function closeAccordion(card) {
+        const trigger = card.querySelector('.faq-trigger');
+        const content = card.querySelector('.faq-content');
+        const chevron = card.querySelector('.faq-chevron');
+        const questionText = card.querySelector('.faq-question');
+
+        if (!content) return;
+        trigger.setAttribute('aria-expanded', 'false');
+        content.classList.remove('max-h-[500px]', 'opacity-100');
+        content.classList.add('max-h-0', 'opacity-0');
+        chevron.classList.remove('rotate-180', 'text-primary');
+        chevron.classList.add('text-on-surface-variant');
+        if (questionText) {
+          questionText.classList.add('text-on-surface');
+          questionText.classList.remove('text-primary');
+        }
+        card.classList.remove('shadow-md', 'border-primary/20');
+        card.classList.add('border-transparent');
+      }
+
+      // Accordion toggle behavior
+      faqCards.forEach(card => {
+        const trigger = card.querySelector('.faq-trigger');
+        trigger.addEventListener('click', () => {
+          const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+          if (isOpen) {
+            closeAccordion(card);
+          } else {
+            openAccordion(card);
+          }
+        });
+      });
+
+      // Unified Filter Function
+      function filterFAQs() {
+        const q = currentQuery.trim().toLowerCase();
+        let visibleCardCount = 0;
+
+        // Toggle clear search button and query badge
+        if (q.length > 0) {
+          clearBtn.classList.remove('hidden');
+          statusMessage.classList.remove('hidden');
+          queryTermSpan.textContent = currentQuery;
+        } else {
+          clearBtn.classList.add('hidden');
+          statusMessage.classList.add('hidden');
+        }
+
+        faqCards.forEach(card => {
+          const cardCategory = card.getAttribute('data-category');
+          const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
+          const questionText = (card.querySelector('.faq-question')?.innerText || '').toLowerCase();
+          const answerText = (card.querySelector('.faq-content p')?.innerText || '').toLowerCase();
+
+          const matchesCategory = (currentCategory === 'all') || (cardCategory === currentCategory);
+          const matchesQuery = !q || questionText.includes(q) || answerText.includes(q) || keywords.includes(q);
+
+          if (matchesCategory && matchesQuery) {
+            card.classList.remove('hidden');
+            visibleCardCount++;
+            
+            // Auto expand matching cards during search for immediate visual clarity
+            if (q.length > 1) {
+              openAccordion(card);
+            }
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        // Hide/Show category groups based on visible items
+        faqGroups.forEach(group => {
+          const hasVisibleCards = Array.from(group.querySelectorAll('.faq-card')).some(c => !c.classList.contains('hidden'));
+          if (hasVisibleCards) {
+            group.classList.remove('hidden');
+          } else {
+            group.classList.add('hidden');
+          }
+        });
+
+        // Toggle empty state
+        if (visibleCardCount === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+      }
+
+      // Input event listener
+      searchInput.addEventListener('input', (e) => {
+        currentQuery = e.target.value;
+        filterFAQs();
+      });
+
+      // Clear search button
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentQuery = '';
+        filterFAQs();
+        searchInput.focus();
+      });
+
+      // Reset button in empty state
+      if (resetSearchBtn) {
+        resetSearchBtn.addEventListener('click', () => {
+          searchInput.value = '';
+          currentQuery = '';
+          currentCategory = 'all';
+          pills.forEach(p => {
+            if (p.getAttribute('data-category') === 'all') {
+              p.classList.remove('bg-pure-white', 'text-on-surface-variant', 'font-medium');
+              p.classList.add('bg-primary', 'text-pure-white', 'font-semibold');
+            } else {
+              p.classList.remove('bg-primary', 'text-pure-white', 'font-semibold');
+              p.classList.add('bg-pure-white', 'text-on-surface-variant', 'font-medium');
+            }
+          });
+          filterFAQs();
+          searchInput.focus();
+        });
+      }
+
+      // Category filter pills click
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          pills.forEach(p => {
+            p.classList.remove('bg-primary', 'text-pure-white', 'font-semibold');
+            p.classList.add('bg-pure-white', 'text-on-surface-variant', 'font-medium');
+          });
+
+          pill.classList.remove('bg-pure-white', 'text-on-surface-variant', 'font-medium');
+          pill.classList.add('bg-primary', 'text-pure-white', 'font-semibold');
+
+          currentCategory = pill.getAttribute('data-category');
+          filterFAQs();
+        });
+      });
+
+      // Quick Search Suggestions
+      quickTags.forEach(tag => {
+        tag.addEventListener('click', () => {
+          const query = tag.getAttribute('data-query');
+          searchInput.value = query;
+          currentQuery = query;
+          filterFAQs();
+        });
+      });
+
+    })();
+  </script>
+</div></main><aside class="fixed bottom-6 right-6 z-50 flex items-center"><a aria-label="Chat with CANDO on WhatsApp" class="flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-md py-3 px-4 rounded-full shadow-[0_4px_16px_rgba(17,17,17,0.18)] transition-transform hover:scale-105 active:scale-95 duration-200" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[24px]">chat</span><span class="font-label-lg text-label-lg font-semibold tracking-wide pr-1">Chat with Us</span></a></aside><footer class="w-full bg-pure-white shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CANDO Tech Logo with Blue Swoosh" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjJ35WktjArv7R-0TTogRoEuFqH5RdtfMXaD8trqJCFc_aooA34vk4ZWE9AcWsJR7PobmZoBjw6Fi55HTdFgGQLxql662YwNUNRyKqHj-LVA0_UZKocbaSXWW6WEjFGCcyw7GPpJCm_NKRGStmGI-OTECvjX0r3liaBx1UMmS8K55UTi36hUNe2QSyWpilWg3CX5yweHdUfKoxQWJEw7VaxDRoVX1qqiY0SoefmrXNQeBZ56CYGIYm"/><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">CANDO</span></div><p class="font-label-lg text-label-lg text-primary font-semibold tracking-wide">Buy. Swap. Upgrade.</p><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Ghana's independent technology destination for genuine iPhones, MacBooks, iPads, and genuine Apple accessories with trusted warranty.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="material-symbols-outlined text-whatsapp-green text-[20px]">verified_user</span><span class="font-label-sm text-label-sm text-on-surface font-medium">Verified Apple Devices &amp; Accessories</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Quick Links</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-home" href="#">Home Overview</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-shop-products" href="#">All Inventory &amp; Deals</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-iphones" href="#">iPhones (Brand New &amp; Used)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-apple-products" href="#">MacBooks, iPads &amp; Audio</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-about-us" href="#">About CANDO</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-primary font-semibold transition-colors" data-path="cando-faqs" href="#">Frequently Asked Questions (FAQs)</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Customer Services</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-swap-your-phone" href="#">Swap Your Phone (Valuation)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-installment-plans" href="#">Flexible Installment Plans</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-contact" href="#">Contact &amp; Support Hub</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-order-tracking" href="#">Delivery &amp; Order Enquiries</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Contact &amp; Visit</h3><div class="flex flex-col gap-space-md"><a class="flex items-start gap-space-sm group" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-whatsapp-green mt-0.5 text-[20px]">chat</span><div><p class="font-label-md text-label-md text-on-surface-variant">WhatsApp &amp; Calls</p><p class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors font-semibold">+233 25 717 4242</p></div></a><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">location_on</span><div><p class="font-label-md text-label-md text-on-surface-variant">Storefront &amp; Hub</p><p class="font-body-sm text-body-sm text-on-surface">Accra &amp; Kumasi, Ghana</p></div></div><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant mt-0.5 text-[20px]">schedule</span><div><p class="font-label-md text-label-md text-on-surface-variant">Business Hours</p><p class="font-body-sm text-body-sm text-on-surface">Mon – Sat: 8:30 AM – 7:00 PM</p></div></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left"><p class="font-label-md text-label-md text-on-surface-variant">© 2026 CANDO. All Rights Reserved. Ghana's Premier Apple Destination.</p><div class="flex items-center gap-space-md text-label-md font-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-success-green">security</span>GH₵ Mobile Money &amp; Cash Accepted</span></div></div></div></footer></body></html>

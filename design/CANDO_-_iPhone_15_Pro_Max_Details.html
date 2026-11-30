@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "on-tertiary-container": "#ffefe9",
+        "success-green": "#16834A",
+        "surface-container-low": "#f3f4f6",
+        "surface-container-lowest": "#ffffff",
+        "on-surface": "#191c1e",
+        "on-error-container": "#93000a",
+        "warning-amber": "#B7791F",
+        "outline-variant": "#c2c6d6",
+        "on-background": "#191c1e",
+        "on-tertiary-fixed": "#351000",
+        "on-tertiary": "#ffffff",
+        "secondary-fixed-dim": "#c8c6c5",
+        "background": "#f8f9fb",
+        "error": "#ba1a1a",
+        "on-primary-container": "#f0f2ff",
+        "tertiary-fixed-dim": "#ffb693",
+        "surface-container-high": "#e7e8ea",
+        "surface-container-highest": "#e1e2e4",
+        "on-secondary": "#ffffff",
+        "surface-variant": "#e1e2e4",
+        "on-secondary-container": "#656464",
+        "on-error": "#ffffff",
+        "pure-white": "#FFFFFF",
+        "surface-container": "#edeef0",
+        "on-primary-fixed-variant": "#004398",
+        "surface-tint": "#0059c7",
+        "outline": "#727785",
+        "surface-bright": "#f8f9fb",
+        "tertiary": "#933a00",
+        "primary-fixed": "#d9e2ff",
+        "inverse-on-surface": "#f0f1f3",
+        "surface": "#f8f9fb",
+        "on-secondary-fixed": "#1c1b1b",
+        "secondary": "#5f5e5e",
+        "on-surface-variant": "#424754",
+        "inverse-primary": "#afc6ff",
+        "primary-container": "#1769e0",
+        "tertiary-fixed": "#ffdbcc",
+        "on-primary": "#ffffff",
+        "blue-hover": "#1056BD",
+        "error-container": "#ffdad6",
+        "secondary-fixed": "#e5e2e1",
+        "surface-dim": "#d9dadc",
+        "primary": "#0051b6",
+        "primary-fixed-dim": "#afc6ff",
+        "secondary-container": "#e5e2e1",
+        "on-secondary-fixed-variant": "#474646",
+        "whatsapp-green": "#25D366",
+        "border-grey": "#E5E7EB",
+        "on-primary-fixed": "#001a43",
+        "on-tertiary-fixed-variant": "#7a2f00",
+        "muted-text": "#6B7280",
+        "tertiary-container": "#ba4c00",
+        "inverse-surface": "#2e3132"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter": "1rem",
+        "space-lg": "1.5rem",
+        "space-xs": "0.25rem",
+        "margin": "1.5rem",
+        "space-sm": "0.5rem",
+        "space-md": "1rem",
+        "space-xl": "2rem"
+      },
+      "fontFamily": {
+        "display-lg-mobile": [
+          "Inter"
+        ],
+        "label-lg": [
+          "Inter"
+        ],
+        "headline-md": [
+          "Inter"
+        ],
+        "headline-lg": [
+          "Inter"
+        ],
+        "body-lg": [
+          "Inter"
+        ],
+        "body-md": [
+          "Inter"
+        ],
+        "label-sm": [
+          "Inter"
+        ],
+        "display-lg": [
+          "Inter"
+        ],
+        "label-md": [
+          "Inter"
+        ],
+        "headline-lg-mobile": [
+          "Inter"
+        ],
+        "headline-sm": [
+          "Inter"
+        ],
+        "body-sm": [
+          "Inter"
+        ]
+      },
+      "fontSize": {
+        "display-lg-mobile": [
+          "32px",
+          {
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "label-lg": [
+          "14px",
+          {
+            "lineHeight": "20px",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-md": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-lg": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.015em",
+            "fontWeight": "700"
+          }
+        ],
+        "body-lg": [
+          "18px",
+          {
+            "lineHeight": "28px",
+            "fontWeight": "400"
+          }
+        ],
+        "body-md": [
+          "16px",
+          {
+            "lineHeight": "24px",
+            "fontWeight": "400"
+          }
+        ],
+        "label-sm": [
+          "11px",
+          {
+            "lineHeight": "14px",
+            "letterSpacing": "0.02em",
+            "fontWeight": "500"
+          }
+        ],
+        "display-lg": [
+          "48px",
+          {
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "label-md": [
+          "12px",
+          {
+            "lineHeight": "16px",
+            "letterSpacing": "0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-lg-mobile": [
+          "26px",
+          {
+            "lineHeight": "34px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "700"
+          }
+        ],
+        "headline-sm": [
+          "18px",
+          {
+            "lineHeight": "26px",
+            "fontWeight": "600"
+          }
+        ],
+        "body-sm": [
+          "14px",
+          {
+            "lineHeight": "20px",
+            "fontWeight": "400"
+          }
+        ]
+      }
+    }
+  }
+};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-on-surface text-pure-white px-margin"><div class="max-w-7xl mx-auto h-9 flex items-center justify-between text-label-sm font-label-sm"><div class="flex items-center gap-space-xs truncate"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">verified</span><span class="truncate">Welcome to CANDO – Your Trusted Destination for Apple Products in Ghana.</span></div><a class="hidden sm:flex items-center gap-space-xs text-pure-white hover:text-whatsapp-green transition-colors flex-shrink-0" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">chat</span><span>Need Help? Chat With Us (0257174242)</span></a></div></div><div class="bg-pure-white/95 backdrop-blur-xl"><div class="max-w-7xl mx-auto px-margin h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-shrink-0"><a class="flex items-center gap-space-sm" data-path="home" href="#"><img alt="CANDO Tech Logo with Blue Swoosh.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBZMYZBPGynSKfF1HrRxlOoec-19UqrphObvPQjqeDvgK79aZZVMPPYPLd-JYtggVqsslG0qQWIGkdhMpNbG8BHKCn54HZaulSFagPu3rpCvZXe_OIR4nJqFwacmiHNfBSBKeiPVe1qGB_LNfP4q2gtUO7ovPN2o8z-XnAQg6P4NKy6Gt6tuhTcHWe33-V1jJfV7ZfKa65KolZ2fOhxQPaLinXOfo8MrsRHgg7dTwddTqEpMF2FkpTUpqg"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none font-bold">CANDO</span><span class="font-label-sm text-label-sm text-primary tracking-wide leading-none mt-0.5">BUY. SWAP. UPGRADE.</span></div></a></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="shop" href="#">Shop</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="iphones" href="#">iPhones</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="apple-products" href="#">Apple Products</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="swap-your-phone" href="#">Swap Your Phone</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="installment-plans" href="#">Installment Plans</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md flex-shrink-0"><button aria-label="Search Products" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><a aria-label="Wishlist" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-tertiary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">2</span></a><a aria-label="Shopping Cart" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-primary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">1</span></a><a class="hidden sm:inline-flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-colors shadow-sm" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-[116px] bg-surface min-h-[calc(100vh-116px)]"><div class="flex flex-col w-full">
+<!-- Breadcrumb Navigation -->
+<div class="w-full bg-surface-container-low/60 py-space-sm">
+<div class="max-w-7xl mx-auto px-margin">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-label-sm font-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" data-path="home" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" data-path="shop" href="#">Shop</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" data-path="iphones" href="#">iPhones</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-semibold truncate">iPhone 15 Pro Max</span>
+</nav>
+</div>
+</div>
+<!-- Main Product Detail Stage -->
+<section class="max-w-7xl mx-auto px-margin py-space-lg w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- LEFT COLUMN: Product Visual Studio (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Main Stage Container -->
+<div class="relative bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center justify-center overflow-hidden">
+<!-- Top Badges / Floating Actions -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between z-10">
+<span class="inline-flex items-center gap-1 bg-surface-container-high text-on-surface px-space-sm py-1 rounded-full text-label-sm font-label-sm font-medium">
+<span class="material-symbols-outlined text-[15px] text-whatsapp-green">verified</span>
+              Original Apple OEM
+            </span>
+<div class="flex items-center gap-space-xs">
+<button aria-label="360 View" class="inline-flex items-center gap-1 bg-surface-container-low hover:bg-surface-container text-on-surface px-2.5 py-1 rounded-full text-label-sm font-label-sm transition-colors">
+<span class="material-symbols-outlined text-[16px] text-primary">view_in_ar</span>
+<span>360° Studio</span>
+</button>
+<button aria-label="Zoom Image" class="w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+</button>
+</div>
+</div>
+<!-- Primary Showcase Frame -->
+<div class="relative w-full aspect-[4/5] max-h-[460px] flex items-center justify-center py-6">
+<img alt="iPhone 15 Pro Max Natural Titanium" class="w-full h-full object-contain transition-all duration-300 transform hover:scale-105" data-alt="Editorial studio photograph of iPhone 15 Pro Max in Natural Titanium finish resting upright on an architectural light grey pedestal, showcasing micro-brushed titanium contours, pristine reflective triple camera sapphire lenses, sleek bezels, diffused cool daylight studio lighting, subtle soft contact shadows, ultra-clean product catalog aesthetic with electric blue lighting accents." id="main-product-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzePRWK2nyVZWSNXIowTRnwXQPPTpRqbiP_bRpriNlvzne5K9srl1KHA1iKcx_qwr417g6wmJWqx5b28KhpXOKAE51YsGgKguCl5opd16DgBo8oP55adOUeoCOGHF1jfePQYUdjIT22dS2wUZuA81xYg_4jN_VsVX2626scTDaaxpJt4vqKERWVxO0Gp-ZR_9x4EXbVo-Bfkjs-wwEt2agbINVGOd1C1YtO2eRTUU"/>
+</div>
+<!-- Bottom Action Bar inside gallery -->
+<div class="w-full pt-space-xs flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1 text-whatsapp-green font-medium">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green animate-pulse"></span>
+              In Stock at Accra &amp; Kumasi Hubs
+            </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">photo_camera</span>
+              Actual Unit Photos
+            </span>
+</div>
+</div>
+<!-- Interactive Thumbnail Strip -->
+<div class="grid grid-cols-4 gap-space-sm" id="gallery-strip">
+<button class="gallery-thumb active-thumb relative bg-surface-container-lowest p-2 rounded-lg transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-primary" onclick="selectGalleryThumb(this, 0)">
+<div class="aspect-square w-full rounded flex items-center justify-center bg-surface-container-low overflow-hidden">
+<img alt="Front Display View" class="w-full h-full object-contain" data-alt="High resolution front view of iPhone 15 Pro Max showing edge-to-edge OLED display, dynamic island, subtle ambient wallpaper glow, minimalist background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJQP9BevaBqnl_F0HqivZSqkLNBQx9gvmiF0JMOu5Xp4clAOdsqxY2zCCktqyRJs4ssXS1ufpOcLSeGPBv17Esjj_rSURbL98SQkDWJGoGsIiyYX9E03iZzg86ytGtuXmGPWKhVrLAUs1tr_SLzGgli-ILOJmLTZuKUziLOefJ5Rb6kKFPmpcDHKjVrkD6O9oP9iGyTD5sE-XWw1NoQXl6J6lSUmHfAZX3ZwnmlvM"/>
+</div>
+<span class="block text-[11px] font-medium text-center text-on-surface mt-1 truncate">Front View</span>
+</button>
+<button class="gallery-thumb relative bg-surface-container-lowest p-2 rounded-lg transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-primary opacity-80 hover:opacity-100" onclick="selectGalleryThumb(this, 1)">
+<div class="aspect-square w-full rounded flex items-center justify-center bg-surface-container-low overflow-hidden">
+<img alt="Rear Titanium &amp; Triple Camera" class="w-full h-full object-contain" data-alt="Detailed studio photo of the back of iPhone 15 Pro Max in Natural Titanium featuring prominent triple-lens camera module and satin glass backplate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIFHSR_j6k725-7HM4pYPZJDsSvXk0N9Zjt7QXLLpujrvlqfkTqjXrnwN_-Kxptd_gczaogOR3Idp7GHXV8xCOJNi6lGIvpoySvmVoucUKKbVzcEcqMOKIjFO1f_t6L7N3xRCttmg_zqIKYqqQ9d6v1Ec2iCV5Ijja9LjjKWFBP8iCsyvp5EE3nK8fA0DbhSk0n9qOITTR2fCI0yXTo4DgJa3-bKWlzoOSCUAzyzQ"/>
+</div>
+<span class="block text-[11px] font-medium text-center text-on-surface mt-1 truncate">Titanium Back</span>
+</button>
+<button class="gallery-thumb relative bg-surface-container-lowest p-2 rounded-lg transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-primary opacity-80 hover:opacity-100" onclick="selectGalleryThumb(this, 2)">
+<div class="aspect-square w-full rounded flex items-center justify-center bg-surface-container-low overflow-hidden">
+<img alt="Sleek Side Profile &amp; Action Button" class="w-full h-full object-contain" data-alt="Macro side profile shot of brushed titanium frame with Action Button and volume rocker of iPhone 15 Pro Max, crisp industrial lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbfWUInn6d589oxBUfQ1qQr869Y6lZX4Kwf4dY9RK70emR1UKDd1WHTPAkbNI3NzadBxFlnK-WEcg_xU6A4fJCHYzAeUYJywMnbmtrxHG1oapPjsoLK3-s2jM54VXxSJS2iGQ6TrEPK-c0Yxtf-OX63IEg-PXyftITkiv_T8JtZ33YuyKMTxcc5VI0U3Fa7Xg0aU0gbBK9tp_IEpSbszXKzEb4fzci0j_BGpM-3sE"/>
+</div>
+<span class="block text-[11px] font-medium text-center text-on-surface mt-1 truncate">Side &amp; Action</span>
+</button>
+<button class="gallery-thumb relative bg-surface-container-lowest p-2 rounded-lg transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-primary opacity-80 hover:opacity-100" onclick="selectGalleryThumb(this, 3)">
+<div class="aspect-square w-full rounded flex items-center justify-center bg-surface-container-low overflow-hidden">
+<img alt="5x Telephoto Macro Lens" class="w-full h-full object-contain" data-alt="Extreme close-up macro studio view of iPhone 15 Pro Max 5x telephoto periscope lens and LiDAR sensor, pristine optics and anti-reflective coating." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJIiY5sxhhRN0v2Da8eOh8nWg-BAiD7Y24RPYJQGOJMT639IWSMNVxt4y8FYHbWsyLCN6GjFNEpgqXvH6b9pcMeacKokp6424G7qiFPbgfulI2XR_P6lZs0dieV52ZGShjHQaisQLM5NN57beMCRpCS1ycSO_wWAyK0Ag5GNjaGBcXCsz3OI-dQg4MAS5QqjVcqG5WcIlwRaqQdkPUtr57k5NVFD-QJtPFKSOSGSw"/>
+</div>
+<span class="block text-[11px] font-medium text-center text-on-surface mt-1 truncate">5x Camera</span>
+</button>
+</div>
+<!-- Quick Trust Badges Strip -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="grid grid-cols-3 gap-space-xs text-center">
+<div class="flex flex-col items-center gap-1 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<span class="text-label-sm font-label-sm font-semibold text-on-surface leading-tight">Grade-A Inspected</span>
+<span class="text-[10px] text-on-surface-variant">Zero Hardware Flaws</span>
+</div>
+<div class="flex flex-col items-center gap-1 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">checklist</span>
+<span class="text-label-sm font-label-sm font-semibold text-on-surface leading-tight">30+ Diagnostics</span>
+<span class="text-[10px] text-on-surface-variant">Passed All Benchmarks</span>
+</div>
+<div class="flex flex-col items-center gap-1 p-2 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-tertiary-container text-[20px]">battery_charging_full</span>
+<span class="text-label-sm font-label-sm font-semibold text-on-surface leading-tight">OEM Battery</span>
+<span class="text-[10px] text-on-surface-variant">Guaranteed &gt; 90% Peak</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Interactive Purchasing Suite (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Header Info Box -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-wider uppercase bg-primary-fixed text-on-primary-fixed-variant px-2.5 py-0.5 rounded-full">
+              APPLE IPHONE — FLAGSHIP SERIES
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SKU: <strong class="text-on-surface">CANDO-IP15PM-256-NT</strong></span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mt-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+              iPhone 15 Pro Max
+            </h1>
+<div class="inline-flex items-center gap-1.5 bg-primary/10 text-primary px-3 py-1 rounded-full text-label-md font-label-md font-semibold self-start sm:self-auto">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+              UK USED (INBOX GRADE A)
+            </div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Experience peak mobile capability: aerospace-grade Natural Titanium chassis, revolutionary 3nm A17 Pro silicon, exclusive 5x optical telephoto lens, and the customizable Action button.
+          </p>
+<!-- Ratings & Verification -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<div class="flex items-center gap-1 text-warning-amber">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold ml-1">4.9</span>
+</div>
+<a class="font-label-md text-label-md text-primary hover:underline font-medium" href="#customer-reviews">
+              (38 Ghana Verified Reviews)
+            </a>
+<span class="text-outline-variant">•</span>
+<span class="inline-flex items-center gap-1 font-label-md text-label-md text-success-green font-medium">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span> Same-Day Delivery in Accra
+            </span>
+</div>
+<!-- Price Display Section -->
+<div class="bg-surface-container-low rounded-lg p-space-md mt-space-xs flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface font-bold tracking-tight" id="display-price">GH₵ 8,500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">GH₵ 9,800</span>
+<span class="bg-tertiary-container text-pure-white text-[11px] font-bold px-2 py-0.5 rounded">Save GH₵ 1,300</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">
+                Pricing includes OEM Fast Charger Cable + 6 Months Store Warranty.
+              </p>
+</div>
+<div class="flex items-center gap-2 bg-pure-white px-3 py-2 rounded shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">chat</span>
+<div class="text-left">
+<span class="block text-[10px] uppercase font-bold text-on-surface-variant">Live Stock Status</span>
+<span class="block text-label-sm font-label-sm font-semibold text-on-surface">3 Units Available</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Selectors Container -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<!-- 1. Condition Selector -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-headline-sm text-on-surface font-bold">1. Select Device Condition</label>
+<button class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" onclick="openConditionInfoModal()">
+<span class="material-symbols-outlined text-[14px]">info</span> Condition Guide
+              </button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm mt-1" role="radiogroup">
+<!-- UK Used (Selected) -->
+<div class="condition-card cursor-pointer rounded-lg p-space-sm transition-all relative bg-primary-fixed/30 shadow-sm" onclick="selectCondition(this, 'UK Used', 8500)">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-primary">UK Used</span>
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+</div>
+<span class="block font-label-sm text-label-sm font-semibold text-on-surface mb-0.5">Inbox Grade A</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-[11px] leading-tight">Direct from UK. Flawless housing, 92%+ battery health.</p>
+<div class="mt-2 text-label-sm font-label-sm font-bold text-on-surface">GH₵ 8,500</div>
+</div>
+<!-- Brand New -->
+<div class="condition-card cursor-pointer rounded-lg p-space-sm transition-all relative bg-surface-container-low hover:bg-surface-container" onclick="selectCondition(this, 'Brand New', 11200)">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Brand New</span>
+<span class="w-4 h-4 rounded-full bg-surface-container-high"></span>
+</div>
+<span class="block font-label-sm text-label-sm font-semibold text-on-surface mb-0.5">Factory Sealed</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-[11px] leading-tight">100% Battery, 1-Year Global Apple Warranty included.</p>
+<div class="mt-2 text-label-sm font-label-sm font-bold text-on-surface">GH₵ 11,200</div>
+</div>
+<!-- Ghana Used -->
+<div class="condition-card cursor-pointer rounded-lg p-space-sm transition-all relative bg-surface-container-low hover:bg-surface-container" onclick="selectCondition(this, 'Ghana Used', 7600)">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Ghana Used</span>
+<span class="w-4 h-4 rounded-full bg-surface-container-high"></span>
+</div>
+<span class="block font-label-sm text-label-sm font-semibold text-on-surface mb-0.5">Local Verified</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-[11px] leading-tight">Fully functional, tested True Tone &amp; FaceID. Great value.</p>
+<div class="mt-2 text-label-sm font-label-sm font-bold text-on-surface">GH₵ 7,600</div>
+</div>
+</div>
+</div>
+<!-- 2. Storage Selector -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-headline-sm text-on-surface font-bold">2. Select Internal Storage</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Recommended for 4K ProRes: 256GB+</span>
+</div>
+<div class="grid grid-cols-4 gap-space-sm mt-1">
+<!-- 128GB (Disabled / Not applicable for 15 PM) -->
+<button class="storage-btn p-2.5 rounded-lg text-center bg-surface-container-low text-outline-variant cursor-not-allowed opacity-50" disabled="">
+<span class="block font-label-lg text-label-lg font-bold">128GB</span>
+<span class="block text-[10px]">Unavailable</span>
+</button>
+<!-- 256GB (Selected) -->
+<button class="storage-btn p-2.5 rounded-lg text-center bg-primary text-on-primary shadow-sm font-label-lg text-label-lg font-bold" onclick="selectStorage(this, '256GB', 0)">
+<span class="block">256GB</span>
+<span class="block text-[10px] font-normal opacity-90">Most Popular</span>
+</button>
+<!-- 512GB -->
+<button class="storage-btn p-2.5 rounded-lg text-center bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg font-bold" onclick="selectStorage(this, '512GB', 1200)">
+<span class="block">512GB</span>
+<span class="block text-[10px] font-normal text-on-surface-variant">+GH₵ 1,200</span>
+</button>
+<!-- 1TB -->
+<button class="storage-btn p-2.5 rounded-lg text-center bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg font-bold" onclick="selectStorage(this, '1TB', 2400)">
+<span class="block">1TB</span>
+<span class="block text-[10px] font-normal text-on-surface-variant">+GH₵ 2,400</span>
+</button>
+</div>
+</div>
+<!-- 3. Color Finish -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-headline-sm text-on-surface font-bold">3. Titanium Finish</label>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold" id="selected-color-label">Natural Titanium</span>
+</div>
+<div class="flex items-center gap-space-md mt-1">
+<!-- Natural Titanium -->
+<button class="color-swatch relative w-10 h-10 rounded-full bg-[#B8B4AE] p-0.5 shadow-sm transform scale-110 ring-2 ring-primary" onclick="selectColor(this, 'Natural Titanium')" title="Natural Titanium">
+<span class="sr-only">Natural Titanium</span>
+</button>
+<!-- Blue Titanium -->
+<button class="color-swatch relative w-10 h-10 rounded-full bg-[#3B4450] p-0.5 shadow-sm hover:scale-105 transition-transform" onclick="selectColor(this, 'Blue Titanium')" title="Blue Titanium">
+<span class="sr-only">Blue Titanium</span>
+</button>
+<!-- White Titanium -->
+<button class="color-swatch relative w-10 h-10 rounded-full bg-[#E3E4E5] p-0.5 shadow-sm hover:scale-105 transition-transform" onclick="selectColor(this, 'White Titanium')" title="White Titanium">
+<span class="sr-only">White Titanium</span>
+</button>
+<!-- Black Titanium -->
+<button class="color-swatch relative w-10 h-10 rounded-full bg-[#2B2B2C] p-0.5 shadow-sm hover:scale-105 transition-transform" onclick="selectColor(this, 'Black Titanium')" title="Black Titanium">
+<span class="sr-only">Black Titanium</span>
+</button>
+</div>
+</div>
+<!-- 4. Battery Health Guarantee Gauge (UK Used Specific) -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-xs" id="battery-health-card">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">battery_std</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Tested Battery Health Guarantee</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-whatsapp-green" id="battery-percentage">92%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+<div class="bg-whatsapp-green h-full rounded-full transition-all duration-500" style="width: 92%"></div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-between">
+<span>Guaranteed peak Apple iOS battery performance (No non-genuine warning).</span>
+<span class="font-medium text-on-surface">Min 85%+ Baseline</span>
+</p>
+</div>
+<!-- 5. Quick Specs Matrix Card -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs text-label-sm font-label-sm bg-surface-container-low/70 rounded-lg p-space-sm">
+<div class="p-2">
+<span class="block text-on-surface-variant text-[11px]">Physical Housing</span>
+<span class="font-semibold text-on-surface">Grade A Flawless</span>
+</div>
+<div class="p-2">
+<span class="block text-on-surface-variant text-[11px]">Box &amp; Cables</span>
+<span class="font-semibold text-on-surface">OEM Fast Cable + Case</span>
+</div>
+<div class="p-2">
+<span class="block text-on-surface-variant text-[11px]">Network Lock</span>
+<span class="font-semibold text-on-surface">Factory Unlocked (All GH SIMs)</span>
+</div>
+<div class="p-2">
+<span class="block text-on-surface-variant text-[11px]">CANDO Warranty</span>
+<span class="font-semibold text-primary">6 Months Coverage</span>
+</div>
+</div>
+<!-- 6. Purchasing Actions Suite -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm">
+<!-- Quantity Stepper -->
+<div class="flex items-center bg-surface-container-low rounded-lg p-1">
+<button aria-label="Decrease Quantity" class="w-10 h-10 flex items-center justify-center text-on-surface hover:bg-surface-container rounded transition-colors" onclick="adjustQty(-1)">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-10 text-center font-label-lg text-label-lg font-bold text-on-surface" id="item-quantity">1</span>
+<button aria-label="Increase Quantity" class="w-10 h-10 flex items-center justify-center text-on-surface hover:bg-surface-container rounded transition-colors" onclick="adjustQty(1)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Primary Add to Cart -->
+<button class="flex-1 min-h-[48px] bg-primary hover:bg-blue-hover text-on-primary rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-space-xs transition-colors shadow-sm" onclick="handleAddToCart()">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>Add to Shopping Bag</span>
+</button>
+<!-- Wishlist Heart -->
+<button aria-label="Add to Wishlist" class="w-12 h-12 flex-shrink-0 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-error transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">favorite_border</span>
+</button>
+</div>
+<!-- WhatsApp Instant Ordering CTA (Direct Conversion) -->
+<a class="w-full min-h-[50px] bg-whatsapp-green hover:bg-success-green text-pure-white rounded-lg font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-sm transition-colors shadow-sm text-center px-space-md" href="https://wa.me/233257174242?text=Hello%20CANDO!%20I%20am%20interested%20in%20purchasing:%20Product:%20iPhone%2015%20Pro%20Max%20%7C%20Condition:%20UK%20Used%20%7C%20Storage:%20256GB%20%7C%20Colour:%20Natural%20Titanium%20%7C%20Displayed%20Price:%20GH%E2%82%B5%208,500.%20Please%20confirm%20availability%20and%20delivery." id="whatsapp-order-cta" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span>Buy via WhatsApp (Instant Confirmation &amp; Photo Proof)</span>
+</a>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant">
+              Prompt response within 5 mins. Pay on Delivery available in Accra &amp; Tema.
+            </p>
+</div>
+</div>
+<!-- Promotional Value Cards (Installment & Phone Swap) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Installment Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm relative overflow-hidden">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">calendar_month</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Pay in Installments</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+                  Spread payments over 2, 3, 4, or 6 months. From <strong class="text-on-surface">GH₵ 1,416/mo</strong>.
+                </p>
+</div>
+</div>
+<a class="w-full py-2 bg-surface-container-low hover:bg-surface-container text-primary font-label-sm font-label-sm font-bold rounded-lg text-center transition-colors flex items-center justify-center gap-1 mt-space-xs" href="https://wa.me/233257174242?text=Hello%20CANDO%20Finance!%20I%20would%20like%20to%20apply%20for%20installment%20payment%20on%20the%20iPhone%2015%20Pro%20Max%20(GH%E2%82%B5%208,500).%20Please%20guide%20me%20on%20eligibility%20terms." rel="noopener noreferrer" target="_blank">
+<span>Enquire About Installments</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Swap Phone Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm relative overflow-hidden">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center flex-shrink-0 text-tertiary">
+<span class="material-symbols-outlined text-[22px]">swap_horiz</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Have a Phone to Swap?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+                  Trade in your current iPhone or Android phone. Instant transparent valuation.
+                </p>
+</div>
+</div>
+<a class="w-full py-2 bg-surface-container-low hover:bg-surface-container text-tertiary font-label-sm font-label-sm font-bold rounded-lg text-center transition-colors flex items-center justify-center gap-1 mt-space-xs" href="https://wa.me/233257174242?text=Hello%20CANDO!%20I%20want%20to%20SWAP%20my%20current%20phone%20towards%20the%20iPhone%2015%20Pro%20Max.%20My%20device%20details%20are:%20" rel="noopener noreferrer" target="_blank">
+<span>Swap Your Phone</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Technical Tabs Section -->
+<section class="max-w-7xl mx-auto px-margin py-space-xl w-full">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Tab Header Strip -->
+<div class="flex items-center gap-space-xs overflow-x-auto bg-surface-container-low/80 p-2 text-label-lg font-label-lg">
+<button class="product-tab px-space-md py-3 rounded-lg font-bold text-on-surface bg-pure-white shadow-sm transition-all whitespace-nowrap" onclick="switchTab(this, 'tab-overview')">
+          Description &amp; Highlights
+        </button>
+<button class="product-tab px-space-md py-3 rounded-lg font-semibold text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" onclick="switchTab(this, 'tab-specs')">
+          Full Specifications
+        </button>
+<button class="product-tab px-space-md py-3 rounded-lg font-semibold text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" onclick="switchTab(this, 'tab-condition')">
+          CANDO 30-Point Inspection
+        </button>
+<button class="product-tab px-space-md py-3 rounded-lg font-semibold text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" onclick="switchTab(this, 'tab-delivery')">
+          Delivery Across Ghana
+        </button>
+</div>
+<!-- Tab 1: Description & Highlights -->
+<div class="tab-pane p-space-lg lg:p-space-xl flex flex-col gap-space-xl" id="tab-overview">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[28px]">hardware</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Aerospace Titanium Frame</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Precision-machined titanium makes the iPhone 15 Pro Max significantly lighter yet remarkably rigid, featuring contoured ergonomic edges and a refined brushed texture.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-whatsapp-green text-[28px]">speed</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">A17 Pro Game-Changing Chip</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Industry-first 3-nanometer architecture featuring hardware-accelerated ray tracing for console-grade gaming and seamless 4K 60fps ProRes video editing on mobile.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-container text-[28px]">camera</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Exclusive 5x Telephoto Zoom</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Innovative tetraprism design produces 120mm equivalent focal length for clean, tack-sharp telephoto shots without digital artifacting or loss of detail.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col gap-1 max-w-xl">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase">USB-C Connector with USB 3</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Transfer speeds up to 10Gb/s</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Record ProRes video directly to external SSD hard drives in real time. Universal convenience allows charging your MacBook, iPad, and iPhone with one cable.
+            </p>
+</div>
+<div class="bg-pure-white p-space-md rounded-xl shadow-sm text-center min-w-[200px]">
+<span class="block font-display-lg text-display-lg font-bold text-primary">20x</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Faster transfer speeds than Lightning</span>
+</div>
+</div>
+</div>
+<!-- Tab 2: Full Specifications -->
+<div class="tab-pane hidden p-space-lg lg:p-space-xl" id="tab-specs">
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<tbody class="divide-y-0">
+<tr class="bg-surface-container-low/40">
+<td class="py-3 px-4 font-semibold text-on-surface w-1/3">Display</td>
+<td class="py-3 px-4 text-on-surface-variant">6.7-inch Super Retina XDR OLED, 120Hz ProMotion, Dynamic Island, Always-On Display, 2000 nits peak outdoor brightness</td>
+</tr>
+<tr>
+<td class="py-3 px-4 font-semibold text-on-surface">Processor</td>
+<td class="py-3 px-4 text-on-surface-variant">Apple A17 Pro (3nm), 6-core CPU (2 performance and 4 efficiency), 6-core GPU, 16-core Neural Engine</td>
+</tr>
+<tr class="bg-surface-container-low/40">
+<td class="py-3 px-4 font-semibold text-on-surface">Camera System</td>
+<td class="py-3 px-4 text-on-surface-variant">Triple System: 48MP Main (f/1.78, sensor-shift OIS), 12MP Ultra-Wide (120° FOV), 12MP 5x Telephoto (120mm, f/2.8). 4K ProRes at 60fps support</td>
+</tr>
+<tr>
+<td class="py-3 px-4 font-semibold text-on-surface">Battery &amp; Charging</td>
+<td class="py-3 px-4 text-on-surface-variant">4,422 mAh capacity, Fast charge up to 50% in 30 mins with 20W+ adapter, 15W MagSafe wireless charging, USB-C Power Delivery</td>
+</tr>
+<tr class="bg-surface-container-low/40">
+<td class="py-3 px-4 font-semibold text-on-surface">Materials &amp; Weight</td>
+<td class="py-3 px-4 text-on-surface-variant">Titanium frame, Ceramic Shield front, textured matte glass back, 221 grams (7.81 ounces), IP68 water resistance (6m up to 30 mins)</td>
+</tr>
+<tr>
+<td class="py-3 px-4 font-semibold text-on-surface">Network &amp; Connectivity</td>
+<td class="py-3 px-4 text-on-surface-variant">5G NR Sub-6GHz, Wi-Fi 6E (802.11ax), Bluetooth 5.3, Second-gen Ultra Wideband chip, Precision Dual-frequency GPS</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Tab 3: CANDO 30-Point Inspection -->
+<div class="tab-pane hidden p-space-lg lg:p-space-xl flex flex-col gap-space-lg" id="tab-condition">
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">Ghana's Most Transparent Pre-Owned Standard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Every UK Used iPhone imported by CANDO passes through our internal 30-point diagnostics suite before hitting shelves.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">verified</span>
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface">Display &amp; True Tone</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Original factory panel confirmed with functional True Tone, ProMotion 120Hz, and zero burn-in.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">verified</span>
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface">Face ID &amp; Biometrics</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dot projector, infrared camera, and flood illuminator thoroughly tested for instant unlock.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">verified</span>
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface">Battery OEM Cycles</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Readings from internal logs confirm low charge count and peak performance capacity above 90%.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">verified</span>
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface">Microphones &amp; Audio</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dual-channel stereo speakers and spatial audio noise-canceling mic matrices audited.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">verified</span>
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface">Carrier Sim Unlocked</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fully unlocked for all cellular networks in Ghana: MTN, Telecel, AT Ghana, and global roaming.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">verified</span>
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface">No iCloud Locks</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Clean IMEI records, verified Apple Activation Lock status ready for your immediate setup.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab 4: Delivery Across Ghana -->
+<div class="tab-pane hidden p-space-lg lg:p-space-xl flex flex-col gap-space-lg" id="tab-delivery">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-primary font-bold">
+<span class="material-symbols-outlined text-[24px]">electric_moped</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Greater Accra &amp; Tema Delivery</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Delivered within <strong>2 to 4 hours</strong> directly to your doorstep, office, or residence. Pay on delivery (Cash or MoMo) accepted upon personal inspection.
+            </p>
+<span class="text-label-md font-label-md text-success-green font-semibold mt-2">Delivery Fee: GH₵ 30 – GH₵ 60</span>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-whatsapp-green font-bold">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Inter-City Express (Other Regions)</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Next-day secured transit to Kumasi, Takoradi, Sunyani, Tamale, Cape Coast, Ho, and Koforidua via VIP Express, OA, or doorstep FedEx partner.
+            </p>
+<span class="text-label-md font-label-md text-success-green font-semibold mt-2">Delivery Fee: GH₵ 50 – GH₵ 80 (Includes Waybill Tracking)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Experiences & Verified Reviews Section -->
+<section class="max-w-7xl mx-auto px-margin py-space-xl w-full" id="customer-reviews">
+<div class="flex flex-col gap-space-lg">
+<!-- Section Header with Overall Metric -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">CANDO REAL EXPERIENCES</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Customer Experiences &amp; Reviews</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">All reviews are from verified WhatsApp and in-store buyers across Ghana.</p>
+</div>
+<div class="flex items-center gap-space-lg bg-surface-container-low px-space-lg py-space-sm rounded-xl">
+<div class="text-center">
+<span class="font-display-lg text-display-lg font-bold text-on-surface leading-none">4.9</span>
+<div class="flex text-warning-amber mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[11px] text-on-surface-variant font-medium">38 Reviews</span>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-success-green">98%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Would Recommend to Family</span>
+</div>
+</div>
+</div>
+<!-- 3 Real Ghanaian Testimonial Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex text-warning-amber">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 days ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+              “Got my UK Used 15 Pro Max in pristine shape. Battery health was actually 94%! Ordered directly via WhatsApp and got it delivered within 2 hours in East Legon. Clean phone!”
+            </p>
+</div>
+<div class="flex items-center gap-space-xs pt-space-xs border-t-0">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary text-label-md">KM</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Kwabena M.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px] text-whatsapp-green">verified</span> East Legon, Accra
+              </span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex text-warning-amber">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 week ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+              “Was hesitant about buying pre-owned, but CANDO's video transparency on battery health and condition before shipping won me over. Delivery to Kumasi was swift and safe.”
+            </p>
+</div>
+<div class="flex items-center gap-space-xs pt-space-xs border-t-0">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary text-label-md">AB</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Akosua B.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px] text-whatsapp-green">verified</span> Adum, Kumasi
+              </span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex text-warning-amber">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 weeks ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+              “Swapped my 12 Pro Max and added cash for this 15 Pro Max. Straightforward valuation without stress or back-and-forth. Definitely upgrading here again next year!”
+            </p>
+</div>
+<div class="flex items-center gap-space-xs pt-space-xs border-t-0">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-on-secondary-fixed text-label-md">DO</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Derrick O.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px] text-whatsapp-green">verified</span> Spintex Road, Accra
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- "You May Also Like" Related Products Grid -->
+<section class="max-w-7xl mx-auto px-margin py-space-xl w-full mb-space-xl">
+<div class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">EXPAND YOUR APPLE SETUP</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">You May Also Like</h2>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:underline font-semibold flex items-center gap-1" data-path="iphones" href="#">
+<span>View All iPhones</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- 4-Column Product Cards Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
+<!-- Card 1: iPhone 15 Pro -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg p-space-sm flex items-center justify-center mb-space-sm overflow-hidden">
+<span class="absolute top-2 left-2 bg-surface-container text-on-surface text-[10px] font-bold px-2 py-0.5 rounded">
+              UK Used
+            </span>
+<img alt="iPhone 15 Pro" class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="Studio catalog shot of iPhone 15 Pro 128GB in Blue Titanium on soft grey surface with crisp reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2WWKuuLGK__CEgdJN-08fpuk0UIJExntThm2Aq8sCrWTo-kG1Z2JJIUpXCNVe7QEI12vxBAW4EgvGSX2guFs2cGFegBlEXTTUR5xbeSZcZPmaA2ETUyCSLymN2d84qLl_AUA5ocgCgc-d0rYHT0P0ubICfeFaWFPtS0Ig3JWZONCQPIZkRLywMQ0z5D3WH61d_bXRlG0lWTyezWP1IQezPqj6ZdDNfgbtwSljkLU"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[11px] text-on-surface-variant uppercase font-medium">Apple iPhone</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors truncate">
+              iPhone 15 Pro
+            </h3>
+<span class="text-label-sm text-label-sm text-on-surface-variant">128GB • 93% Battery</span>
+<div class="mt-2 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">GH₵ 7,200</span>
+<a class="w-8 h-8 rounded-full bg-primary-fixed hover:bg-primary hover:text-on-primary text-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: iPhone 16 Pro Max -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg p-space-sm flex items-center justify-center mb-space-sm overflow-hidden">
+<span class="absolute top-2 left-2 bg-primary text-on-primary text-[10px] font-bold px-2 py-0.5 rounded">
+              Brand New
+            </span>
+<img alt="iPhone 16 Pro Max" class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="Editorial product shot of iPhone 16 Pro Max in Desert Titanium finish on pure white studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCARER3sCcQKUH6wWb_k0bgkIMbbmSPeh1aYg8VEY28RoUJv5VwK78t3CcCsR6debJf58yfUp4rHO4M2a24XMo4oaTjlXeD-bvE4tNiLd_F0ka1HJvkljobr_kawcg9Tge8LrvxMGlQo7IDfwcM1wRb1VrBMlx81smkqd9-419rjUgQUz0HuuLVm1IRDh8IVFSlmlacbi6Kz6T2Zq7ar0BVHQAMsE8VYzqRNdrOYdk"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[11px] text-on-surface-variant uppercase font-medium">Apple iPhone</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors truncate">
+              iPhone 16 Pro Max
+            </h3>
+<span class="text-label-sm text-label-sm text-on-surface-variant">256GB • Sealed Box</span>
+<div class="mt-2 flex items-baseline justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">GH₵ 19,700</span>
+<span class="text-[10px] text-on-surface-variant">or GH₵ 11,500 UK Used</span>
+</div>
+<a class="w-8 h-8 rounded-full bg-primary-fixed hover:bg-primary hover:text-on-primary text-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: iPhone 14 Pro Max -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg p-space-sm flex items-center justify-center mb-space-sm overflow-hidden">
+<span class="absolute top-2 left-2 bg-surface-container text-on-surface text-[10px] font-bold px-2 py-0.5 rounded">
+              UK Used
+            </span>
+<img alt="iPhone 14 Pro Max" class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="Studio shot of iPhone 14 Pro Max in Deep Purple resting gracefully on soft grey stone pedestal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLSScpi5IwcOcF_EAcBCubcTHaq_UNxoZaF_gIk7yoy3oTu_CU1ODCwGU_bxiexy-rC8T-b7oc67XNneeFg0HQNQfqwnFi51Kigq8JFlSfrbHs110L6c6WCbTukEhYhTHqsAqF4eR26QWYNUQdzGcXDwLQJ5WNURgbXHD0VmxwBMmFd1EFtnMv70nObqG1YZYdER7TvS7i8QtWR2lhAEp6oWfc_JMZn4XGTLXknzo"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[11px] text-on-surface-variant uppercase font-medium">Apple iPhone</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors truncate">
+              iPhone 14 Pro Max
+            </h3>
+<span class="text-label-sm text-label-sm text-on-surface-variant">128GB • 89% Battery</span>
+<div class="mt-2 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">GH₵ 6,800</span>
+<a class="w-8 h-8 rounded-full bg-primary-fixed hover:bg-primary hover:text-on-primary text-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 4: AirPods Audio Accessory -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="relative w-full aspect-square bg-surface-container-low rounded-lg p-space-sm flex items-center justify-center mb-space-sm overflow-hidden">
+<span class="absolute top-2 left-2 bg-success-green text-pure-white text-[10px] font-bold px-2 py-0.5 rounded">
+              Original Audio
+            </span>
+<img alt="Apple AirPods Pro 2" class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="High quality studio shot of Apple AirPods Pro 2 wireless earbuds emerging from charging case on minimalist light grey counter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhRaBjIinRNnKAEhOSvbZRH8BqSNmjpXhDOPegOKHVvDjr4WWhBiA3vQWcAfgheVlZbPdhj7hCAXem8oD0gb9yTJ5F5-jvcOLkjX0_SMLmIKMq-Jvwe3R3kIXjR8Dnj25v-7evsWNA_8Btt7aSP6MK2QOMfmH-oTeN8FfLr9lwb0b4PdJ6q3pXtegOV1zeQKR25GrzF5D7HYgRriNy0_TaDkC5nW0KIKMVXXORpBA"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[11px] text-on-surface-variant uppercase font-medium">Apple Audio</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold group-hover:text-primary transition-colors truncate">
+              AirPods Pro 2 / AirPods 4
+            </h3>
+<span class="text-label-sm text-label-sm text-on-surface-variant">Active Noise Cancelling</span>
+<div class="mt-2 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">GH₵ 2,200</span>
+<a class="w-8 h-8 rounded-full bg-primary-fixed hover:bg-primary hover:text-on-primary text-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Persistent Floating WhatsApp Action Widget -->
+<aside aria-label="Customer Support Widget" class="fixed bottom-6 right-6 z-40">
+<a class="group flex items-center gap-2 bg-whatsapp-green hover:bg-success-green text-pure-white px-4 py-3 rounded-full shadow-xl transition-all transform hover:scale-105" href="https://wa.me/233257174242?text=Hello%20CANDO!%20I%20have%20a%20question%20regarding%20the%20iPhone%2015%20Pro%20Max." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<div class="flex flex-col text-left pr-1">
+<span class="text-[10px] font-semibold uppercase leading-tight opacity-90">Need Help? Chat With Us</span>
+<span class="font-label-sm text-label-sm font-bold leading-tight">0257174242</span>
+</div>
+</a>
+</aside>
+<!-- Notification Toast Modal Container (Cart / Confirmation) -->
+<div class="fixed bottom-6 left-6 z-50 transform translate-y-32 opacity-0 transition-all duration-300 pointer-events-none" id="toast-notification">
+<div class="bg-on-surface text-pure-white px-space-md py-3 rounded-xl shadow-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold">iPhone 15 Pro Max Added</span>
+<span class="text-[11px] text-surface-variant">Your shopping bag has been updated.</span>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript logic for Product Details suite -->
+<script>
+    // State management
+    const productState = {
+      model: "iPhone 15 Pro Max",
+      condition: "UK Used",
+      conditionBasePrice: 8500,
+      storage: "256GB",
+      storageDelta: 0,
+      color: "Natural Titanium",
+      quantity: 1,
+      batteryHealth: "92%"
+    };
+
+    function updatePriceAndLink() {
+      const totalPrice = (productState.conditionBasePrice + productState.storageDelta) * productState.quantity;
+      const formatted = 'GH₵ ' + totalPrice.toLocaleString('en-US');
+      
+      const priceElem = document.getElementById('display-price');
+      if (priceElem) priceElem.innerText = formatted;
+
+      const whatsappText = `Hello CANDO! I am interested in purchasing: Product: ${productState.model} | Condition: ${productState.condition} | Storage: ${productState.storage} | Colour: ${productState.color} | Qty: ${productState.quantity} | Total Price: ${formatted}. Please confirm availability and delivery.`;
+      
+      const cta = document.getElementById('whatsapp-order-cta');
+      if (cta) {
+        cta.href = `https://wa.me/233257174242?text=${encodeURIComponent(whatsappText)}`;
+      }
+    }
+
+    function selectCondition(element, conditionName, basePrice) {
+      document.querySelectorAll('.condition-card').forEach(card => {
+        card.classList.remove('bg-primary-fixed/30');
+        card.classList.add('bg-surface-container-low');
+        const iconContainer = card.querySelector('.material-symbols-outlined');
+        if (iconContainer) {
+          iconContainer.outerHTML = '<span class="w-4 h-4 rounded-full bg-surface-container-high"></span>';
+        }
+      });
+
+      element.classList.remove('bg-surface-container-low');
+      element.classList.add('bg-primary-fixed/30');
+      const dot = element.querySelector('.rounded-full.bg-surface-container-high');
+      if (dot) {
+        dot.outerHTML = '<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>';
+      }
+
+      productState.condition = conditionName;
+      productState.conditionBasePrice = basePrice;
+
+      // Adjust battery display for brand new vs used
+      const batteryCard = document.getElementById('battery-health-card');
+      const batteryPercentage = document.getElementById('battery-percentage');
+      if (conditionName === 'Brand New') {
+        productState.batteryHealth = '100%';
+        if (batteryPercentage) batteryPercentage.innerText = '100%';
+      } else {
+        productState.batteryHealth = '92%';
+        if (batteryPercentage) batteryPercentage.innerText = '92%';
+      }
+
+      updatePriceAndLink();
+    }
+
+    function selectStorage(element, storageSize, priceDelta) {
+      document.querySelectorAll('.storage-btn:not([disabled])').forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        btn.classList.add('bg-surface-container-low', 'text-on-surface');
+      });
+
+      element.classList.remove('bg-surface-container-low', 'text-on-surface');
+      element.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+
+      productState.storage = storageSize;
+      productState.storageDelta = priceDelta;
+      updatePriceAndLink();
+    }
+
+    function selectColor(element, colorName) {
+      document.querySelectorAll('.color-swatch').forEach(swatch => {
+        swatch.classList.remove('ring-2', 'ring-primary', 'scale-110');
+      });
+
+      element.classList.add('ring-2', 'ring-primary', 'scale-110');
+      productState.color = colorName;
+
+      const label = document.getElementById('selected-color-label');
+      if (label) label.innerText = colorName;
+
+      updatePriceAndLink();
+    }
+
+    function adjustQty(amount) {
+      const newQty = productState.quantity + amount;
+      if (newQty >= 1 && newQty <= 5) {
+        productState.quantity = newQty;
+        const qtyDisplay = document.getElementById('item-quantity');
+        if (qtyDisplay) qtyDisplay.innerText = newQty;
+        updatePriceAndLink();
+      }
+    }
+
+    function selectGalleryThumb(element, index) {
+      document.querySelectorAll('.gallery-thumb').forEach(thumb => {
+        thumb.classList.remove('ring-2', 'ring-primary', 'opacity-100');
+        thumb.classList.add('opacity-80');
+      });
+      element.classList.remove('opacity-80');
+      element.classList.add('ring-2', 'ring-primary', 'opacity-100');
+    }
+
+    function switchTab(element, tabId) {
+      document.querySelectorAll('.product-tab').forEach(tab => {
+        tab.classList.remove('bg-pure-white', 'text-on-surface', 'shadow-sm', 'font-bold');
+        tab.classList.add('text-on-surface-variant', 'font-semibold');
+      });
+      element.classList.remove('text-on-surface-variant', 'font-semibold');
+      element.classList.add('bg-pure-white', 'text-on-surface', 'shadow-sm', 'font-bold');
+
+      document.querySelectorAll('.tab-pane').forEach(pane => {
+        pane.classList.add('hidden');
+      });
+      const targetPane = document.getElementById(tabId);
+      if (targetPane) targetPane.classList.remove('hidden');
+    }
+
+    function handleAddToCart() {
+      const toast = document.getElementById('toast-notification');
+      if (toast) {
+        toast.classList.remove('translate-y-32', 'opacity-0', 'pointer-events-none');
+        setTimeout(() => {
+          toast.classList.add('translate-y-32', 'opacity-0', 'pointer-events-none');
+        }, 3200);
+      }
+    }
+
+    function openConditionInfoModal() {
+      const targetTab = document.querySelector('[onclick*="tab-condition"]');
+      if (targetTab) {
+        targetTab.scrollIntoView({ behavior: 'smooth' });
+        targetTab.click();
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-pure-white shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CANDO Tech Logo with Blue Swoosh.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBZMYZBPGynSKfF1HrRxlOoec-19UqrphObvPQjqeDvgK79aZZVMPPYPLd-JYtggVqsslG0qQWIGkdhMpNbG8BHKCn54HZaulSFagPu3rpCvZXe_OIR4nJqFwacmiHNfBSBKeiPVe1qGB_LNfP4q2gtUO7ovPN2o8z-XnAQg6P4NKy6Gt6tuhTcHWe33-V1jJfV7ZfKa65KolZ2fOhxQPaLinXOfo8MrsRHgg7dTwddTqEpMF2FkpTUpqg"/><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">CANDO</span></div><p class="font-label-lg text-label-lg text-primary font-semibold tracking-wide">Buy. Swap. Upgrade.</p><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Ghana's independent technology destination for genuine iPhones, MacBooks, iPads, and genuine Apple accessories with trusted warranty.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="material-symbols-outlined text-whatsapp-green text-[20px]">verified_user</span><span class="font-label-sm text-label-sm text-on-surface font-medium">Verified Apple Devices &amp; Accessories</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Quick Links</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#">Home Overview</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="shop" href="#">All Inventory &amp; Deals</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="iphones" href="#">iPhones (Brand New &amp; Used)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="apple-products" href="#">MacBooks, iPads &amp; Audio</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Customer Services</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="swap-your-phone" href="#">Swap Your Phone (Valuation)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="installment-plans" href="#">Flexible Installment Plans</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="faqs-warranty" href="#">Device Warranty &amp; Terms</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="order-tracking" href="#">Delivery &amp; Order Enquiries</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Contact &amp; Visit</h3><div class="flex flex-col gap-space-md"><a class="flex items-start gap-space-sm group" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-whatsapp-green mt-0.5 text-[20px]">chat</span><div><p class="font-label-md text-label-md text-on-surface-variant">WhatsApp &amp; Calls</p><p class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors font-semibold">+233 25 717 4242</p></div></a><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">location_on</span><div><p class="font-label-md text-label-md text-on-surface-variant">Storefront &amp; Hub</p><p class="font-body-sm text-body-sm text-on-surface">Accra &amp; Kumasi, Ghana</p></div></div><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant mt-0.5 text-[20px]">schedule</span><div><p class="font-label-md text-label-md text-on-surface-variant">Business Hours</p><p class="font-body-sm text-body-sm text-on-surface">Mon – Sat: 8:30 AM – 7:00 PM</p></div></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left"><p class="font-label-md text-label-md text-on-surface-variant">© 2026 CANDO. All Rights Reserved. Ghana's Premier Apple Destination.</p><div class="flex items-center gap-space-md text-label-md font-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-success-green">security</span>GH₵ Mobile Money &amp; Cash Accepted</span></div></div></div></footer>
+</body></html>

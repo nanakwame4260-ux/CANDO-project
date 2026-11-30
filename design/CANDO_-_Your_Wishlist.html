@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "background": "#f8f9fb",
+        "surface-variant": "#e1e2e4",
+        "tertiary-fixed": "#ffdbcc",
+        "on-secondary-fixed-variant": "#474646",
+        "secondary-fixed": "#e5e2e1",
+        "outline-variant": "#c2c6d6",
+        "on-primary": "#ffffff",
+        "on-surface": "#191c1e",
+        "blue-hover": "#1056BD",
+        "primary": "#0051b6",
+        "surface": "#f8f9fb",
+        "on-primary-container": "#f0f2ff",
+        "on-secondary-container": "#656464",
+        "on-primary-fixed-variant": "#004398",
+        "surface-tint": "#0059c7",
+        "success-green": "#16834A",
+        "on-secondary-fixed": "#1c1b1b",
+        "surface-bright": "#f8f9fb",
+        "inverse-primary": "#afc6ff",
+        "muted-text": "#6B7280",
+        "inverse-surface": "#2e3132",
+        "on-tertiary-fixed-variant": "#7a2f00",
+        "on-secondary": "#ffffff",
+        "on-error": "#ffffff",
+        "tertiary-container": "#ba4c00",
+        "surface-container-high": "#e7e8ea",
+        "whatsapp-green": "#25D366",
+        "on-error-container": "#93000a",
+        "tertiary": "#933a00",
+        "surface-dim": "#d9dadc",
+        "secondary-container": "#e5e2e1",
+        "primary-fixed": "#d9e2ff",
+        "warning-amber": "#B7791F",
+        "on-primary-fixed": "#001a43",
+        "on-tertiary-container": "#ffefe9",
+        "primary-fixed-dim": "#afc6ff",
+        "secondary": "#5f5e5e",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-fixed": "#351000",
+        "surface-container-low": "#f3f4f6",
+        "error": "#ba1a1a",
+        "on-background": "#191c1e",
+        "inverse-on-surface": "#f0f1f3",
+        "border-grey": "#E5E7EB",
+        "outline": "#727785",
+        "secondary-fixed-dim": "#c8c6c5",
+        "pure-white": "#FFFFFF",
+        "surface-container-highest": "#e1e2e4",
+        "error-container": "#ffdad6",
+        "surface-container-lowest": "#ffffff",
+        "tertiary-fixed-dim": "#ffb693",
+        "surface-container": "#edeef0",
+        "primary-container": "#1769e0",
+        "on-surface-variant": "#424754"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter": "1rem",
+        "space-md": "1rem",
+        "space-sm": "0.5rem",
+        "space-xs": "0.25rem",
+        "margin": "1.5rem",
+        "space-lg": "1.5rem",
+        "space-xl": "2rem"
+      },
+      "fontFamily": {
+        "label-sm": ["Inter"],
+        "label-lg": ["Inter"],
+        "headline-lg": ["Inter"],
+        "headline-lg-mobile": ["Inter"],
+        "display-lg": ["Inter"],
+        "headline-sm": ["Inter"],
+        "headline-md": ["Inter"],
+        "body-md": ["Inter"],
+        "label-md": ["Inter"],
+        "body-sm": ["Inter"],
+        "body-lg": ["Inter"],
+        "display-lg-mobile": ["Inter"]
+      },
+      "fontSize": {
+        "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+        "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+        "headline-lg-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "headline-sm": ["18px", {"lineHeight": "26px", "fontWeight": "600"}],
+        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+      }
+    }
+  }
+};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-on-surface text-pure-white px-margin"><div class="max-w-7xl mx-auto h-9 flex items-center justify-between text-label-sm font-label-sm"><div class="flex items-center gap-space-xs truncate"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">verified</span><span class="truncate">Welcome to CANDO – Your Trusted Destination for Apple Products in Ghana.</span></div><a class="hidden sm:flex items-center gap-space-xs text-pure-white hover:text-whatsapp-green transition-colors flex-shrink-0" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[15px] text-whatsapp-green">chat</span><span>Need Help? Chat With Us (0257174242)</span></a></div></div><div class="bg-pure-white/95 backdrop-blur-xl"><div class="max-w-7xl mx-auto px-margin h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-shrink-0"><a class="flex items-center gap-space-sm" data-path="cando-home" href="#"><img alt="CANDO Tech Logo with Blue Swoosh" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjJ35WktjArv7R-0TTogRoEuFqH5RdtfMXaD8trqJCFc_aooA34vk4ZWE9AcWsJR7PobmZoBjw6Fi55HTdFgGQLxql662YwNUNRyKqHj-LVA0_UZKocbaSXWW6WEjFGCcyw7GPpJCm_NKRGStmGI-OTECvjX0r3liaBx1UMmS8K55UTi36hUNe2QSyWpilWg3CX5yweHdUfKoxQWJEw7VaxDRoVX1qqiY0SoefmrXNQeBZ56CYGIYm"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none font-bold">CANDO</span><span class="font-label-sm text-label-sm text-primary tracking-wide leading-none mt-0.5">BUY. SWAP. UPGRADE.</span></div></a></div><nav class="hidden xl:flex items-center gap-space-md 2xl:gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-shop-products" href="#">Shop</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-iphones" href="#">iPhones</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-apple-products" href="#">Apple Products</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-swap-your-phone" href="#">Swap Your Phone</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-installment-plans" href="#">Installment Plans</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-about-us" href="#">About Us</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors py-2" data-path="cando-contact" href="#">Contact</a><a class="font-label-lg text-label-lg text-primary font-bold transition-colors py-2" data-path="cando-faqs" href="#">FAQs</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md flex-shrink-0"><button aria-label="Search Products" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><a aria-label="Wishlist" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cando-wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-tertiary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">2</span></a><a aria-label="Shopping Cart" class="relative w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-colors" data-path="cando-shopping-cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 w-4 h-4 bg-primary-container text-pure-white text-[10px] font-bold rounded-full flex items-center justify-center leading-none">1</span></a><a class="hidden sm:inline-flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-md py-2.5 rounded-lg font-label-lg text-label-lg transition-colors shadow-sm" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-[116px] bg-surface min-h-[calc(100vh-116px)]"><div class="flex flex-col w-full">
+<!-- Notification Toast Container -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-space-xs pointer-events-none items-center w-full max-w-sm px-margin" id="toast-container"></div>
+<!-- Clear Wishlist Confirmation Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/60 backdrop-blur-sm p-margin" id="clear-modal">
+<div class="bg-pure-white rounded-xl shadow-xl max-w-md w-full p-space-lg flex flex-col gap-space-md transform transition-all scale-95 opacity-0 duration-200" id="clear-modal-content">
+<div class="w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">delete_sweep</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Clear Entire Wishlist?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Are you sure you want to remove all saved devices from your wishlist? This action cannot be undone.</p>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" id="cancel-clear-btn">Cancel</button>
+<button class="px-space-md py-2.5 rounded-lg bg-error hover:bg-on-error-container text-on-error font-label-lg text-label-lg transition-colors shadow-sm flex items-center gap-space-xs" id="confirm-clear-btn">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Yes, Clear Wishlist</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Page Container -->
+<div class="max-w-7xl mx-auto px-margin py-space-lg w-full flex flex-col gap-space-xl">
+<!-- Breadcrumb & Header Section -->
+<div class="flex flex-col gap-space-sm">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-label-sm font-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" data-path="cando-home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Home</span>
+</a>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Wishlist</span>
+</nav>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mt-space-xs">
+<div class="flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-space-xs bg-primary-fixed text-on-primary-fixed px-space-sm py-1 rounded-full text-label-sm font-label-sm font-semibold tracking-wide w-fit">
+<span class="material-symbols-outlined text-[14px]">bookmark_heart</span>
+<span>SAVED PRODUCTS &amp; FAVORITES</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">Your Wishlist</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Keep your favourite devices close. Save products you love and come back whenever you're ready to upgrade or enquire directly via WhatsApp.</p>
+</div>
+<!-- Wishlist Quick Stats & Controls -->
+<div class="flex flex-wrap items-center gap-space-sm bg-pure-white p-space-sm rounded-xl shadow-sm" id="wishlist-toolbar">
+<div class="flex items-center gap-space-xs px-space-sm py-1.5 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold" id="wishlist-count-badge">6 Saved Items</span>
+</div>
+<button class="inline-flex items-center gap-space-xs bg-primary hover:bg-blue-hover text-on-primary px-space-md py-2.5 rounded-lg font-label-lg text-label-lg font-semibold transition-colors shadow-sm" id="move-all-btn">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Move All to Cart</span>
+</button>
+<button class="inline-flex items-center gap-space-xs bg-surface-container-low hover:bg-error-container hover:text-error text-on-surface-variant px-space-sm py-2.5 rounded-lg font-label-lg text-label-lg transition-colors" id="open-clear-modal-btn" title="Clear all items">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+<span class="hidden sm:inline">Clear Wishlist</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Active Wishlist Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md" id="wishlist-grid">
+<!-- Product 1 -->
+<article class="wishlist-card bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden relative group" data-id="wl-1">
+<button class="remove-item-btn absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-pure-white/90 backdrop-blur-md shadow-sm text-error flex items-center justify-center hover:bg-error-container transition-colors" data-id="wl-1" data-name="iPhone 16 Pro Max" title="Remove from wishlist">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-primary-fixed text-on-primary-fixed">Brand New (Sealed)</span>
+<span class="px-2 py-0.5 rounded-md text-label-sm font-label-sm bg-surface-container text-on-surface-variant font-medium">1 Year Warranty</span>
+</div>
+<div class="w-full h-52 rounded-lg bg-surface flex items-center justify-center p-space-sm overflow-hidden mt-space-xs">
+<img class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300" data-alt="Official Apple iPhone 16 Pro Max in Desert Titanium resting on a clean minimalist studio surface with soft natural lighting and electric blue ambient tech reflections, professional 4K tech product photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4xBM2-J2Pc0Fl78GZ_l_qkodeaBbUcnugOV1Z4WGunj6jeJknstT-BOhRKxbTbHkhZDyTfhOyc467SIX1GwodyaGjo0h7-NZOmfFm1f9fYa3Vvke6khO86tlpcQOuop0Ct2KTv4rRX9W7voiJTEy66ANSvg3ENUX8v2tiMpriB7uamJLIeCaAXWQ5hVlXrCiM8MWlTmbgVJSYJxO1jH7ET-y0W6WtAoPkpIExeSI"/>
+</div>
+<div class="flex flex-col gap-1 mt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">iPhones / Pro Max</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">iPhone 16 Pro Max</h2>
+<p class="font-body-sm text-body-sm text-muted-text">256GB Storage • Desert Titanium • Official Apple Sealed</p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Price in Cedis</span>
+<p class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">GH₵ 15,500</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" data-path="cando-product-detail" href="#">
+<span>View Specs</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<button class="add-to-cart-btn w-full bg-primary hover:bg-blue-hover text-on-primary py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" data-id="wl-1" data-name="iPhone 16 Pro Max (256GB)" data-price="15500">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<a class="w-full bg-whatsapp-green hover:bg-success-green text-pure-white py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20enquiring%20about%20the%20iPhone%2016%20Pro%20Max%20(Brand%20New%2C%20256GB)%20listed%20for%20GH%E2%82%B5%2015%2C500." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Product 2 -->
+<article class="wishlist-card bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden relative group" data-id="wl-2">
+<button class="remove-item-btn absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-pure-white/90 backdrop-blur-md shadow-sm text-error flex items-center justify-center hover:bg-error-container transition-colors" data-id="wl-2" data-name="iPhone 15 Pro Max" title="Remove from wishlist">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container-high text-on-surface">UK Used (Grade A)</span>
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-success-green/10 text-success-green flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">battery_charging_full</span>
+<span>92% Battery</span>
+</span>
+</div>
+<div class="w-full h-52 rounded-lg bg-surface flex items-center justify-center p-space-sm overflow-hidden mt-space-xs">
+<img class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300" data-alt="Apple iPhone 15 Pro Max Natural Titanium on minimalist podium studio lighting, highlighting smooth titanium frame, mint condition without scuffs, professional e-commerce studio render" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsSnCe72TAEbOwgnLcoCjcl7-SYNdfGlQ_c-GCOGdQTV1AkJisT_aaKpej8LRO5deHorGBg04vcnCy1lnkcIO4R6qA6Y7lfnTGSGoggmtkt2vlY7kMPgZejPHDin7jKC78B-N_EqA_qSFRQ0dIzXrimQucNUPpQfxn6-c0-bpMTYkMoK5VeaBwLrhUSS75BTeJKQXQwOeK8PD5zr19jxruT9zY3X1zpBXCbUPvEDM"/>
+</div>
+<div class="flex flex-col gap-1 mt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">iPhones / Pre-Owned</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">iPhone 15 Pro Max</h2>
+<p class="font-body-sm text-body-sm text-muted-text">256GB Storage • Natural Titanium • Home Used Grade A</p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Price in Cedis</span>
+<p class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">GH₵ 9,500</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" data-path="cando-product-detail" href="#">
+<span>View Specs</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<button class="add-to-cart-btn w-full bg-primary hover:bg-blue-hover text-on-primary py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" data-id="wl-2" data-name="iPhone 15 Pro Max UK Used" data-price="9500">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<a class="w-full bg-whatsapp-green hover:bg-success-green text-pure-white py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20enquiring%20about%20the%20iPhone%2015%20Pro%20Max%20(UK%20Used%20Grade%20A%2C%20256GB%2C%2092%25%20BH)%20for%20GH%E2%82%B5%209%2C500." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Product 3 -->
+<article class="wishlist-card bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden relative group" data-id="wl-3">
+<button class="remove-item-btn absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-pure-white/90 backdrop-blur-md shadow-sm text-error flex items-center justify-center hover:bg-error-container transition-colors" data-id="wl-3" data-name="iPhone 14 Pro Max" title="Remove from wishlist">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-warning-amber/15 text-warning-amber">Ghana Used (Tested)</span>
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">battery_5_bar</span>
+<span>88% Battery</span>
+</span>
+</div>
+<div class="w-full h-52 rounded-lg bg-surface flex items-center justify-center p-space-sm overflow-hidden mt-space-xs">
+<img class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300" data-alt="Apple iPhone 14 Pro Max in Deep Purple shown from sleek angle on clean platform, certified pre-owned condition, crisp studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIegO_OdNMjj_KZUGiTJGCHcv3A_LhUbjIn7jDJuJEz7sycmOKeLptSu_Z6-j8OyJYShzVzGAj1hMWJjAxJCxMc3qoR8919071JyMbt4dpN0gasKZ2q0oVFzhVJQLJYbTMpeu6iytSxb6za_lz4HHBzQ_7_tXm2D7eXVB9BxMGy1aYWyn-hYLCsSIro1STEabtMIbEAYdffN6V-5fFWnAKv1xhCYvilJC_0lTDxes"/>
+</div>
+<div class="flex flex-col gap-1 mt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">iPhones / Pre-Owned</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">iPhone 14 Pro Max</h2>
+<p class="font-body-sm text-body-sm text-muted-text">128GB Storage • Deep Purple • Fully Inspected</p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Price in Cedis</span>
+<p class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">GH₵ 7,200</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" data-path="cando-product-detail" href="#">
+<span>View Specs</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<button class="add-to-cart-btn w-full bg-primary hover:bg-blue-hover text-on-primary py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" data-id="wl-3" data-name="iPhone 14 Pro Max Ghana Used" data-price="7200">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<a class="w-full bg-whatsapp-green hover:bg-success-green text-pure-white py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20enquiring%20about%20the%20iPhone%2014%20Pro%20Max%20(Ghana%20Used%2C%20128GB%2C%2088%25%20BH)%20for%20GH%E2%82%B5%207%2C200." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Product 4 -->
+<article class="wishlist-card bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden relative group" data-id="wl-4">
+<button class="remove-item-btn absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-pure-white/90 backdrop-blur-md shadow-sm text-error flex items-center justify-center hover:bg-error-container transition-colors" data-id="wl-4" data-name="MacBook Air M2" title="Remove from wishlist">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container-high text-on-surface">UK Used (Grade A)</span>
+<span class="px-2 py-0.5 rounded-md text-label-sm font-label-sm bg-surface-container text-on-surface-variant font-medium">96% Battery Cycle</span>
+</div>
+<div class="w-full h-52 rounded-lg bg-surface flex items-center justify-center p-space-sm overflow-hidden mt-space-xs">
+<img class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300" data-alt="Apple MacBook Air M2 in Midnight dark blue opened in three-quarters view displaying crisp desktop screen, polished aluminum finish, sleek modern studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsKgP7qlag3ak_NNtJzF918iTy7n4i18PmgjMngc0F6ZWEKEtUoU8gOcNx-nL4ZyamBdCbOoJzglB6rMLh024dcerUtmt7MkO2StDTkpr6rDOlGaJ4WNcRN6lWJ9SO4O7UDE9I6GqdCCa0BVNnIn4bPQ6sIlDpGL0mJlkKf5szIMnzmXCT2ESAkviEbiS6MkqjufhtQZ8MU-tlaqxAUU41aG_OLa0UEUEvwcgnBV0"/>
+</div>
+<div class="flex flex-col gap-1 mt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">MacBooks &amp; Laptops</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">MacBook Air M2</h2>
+<p class="font-body-sm text-body-sm text-muted-text">8GB Unified RAM • 256GB SSD • Midnight Finish</p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Price in Cedis</span>
+<p class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">GH₵ 10,500</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" data-path="cando-product-detail" href="#">
+<span>View Specs</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<button class="add-to-cart-btn w-full bg-primary hover:bg-blue-hover text-on-primary py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" data-id="wl-4" data-name="MacBook Air M2 Midnight" data-price="10500">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<a class="w-full bg-whatsapp-green hover:bg-success-green text-pure-white py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20enquiring%20about%20the%20MacBook%20Air%20M2%20(UK%20Used%20Grade%20A%2C%20256GB)%20for%20GH%E2%82%B5%2010%2C500." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Product 5 -->
+<article class="wishlist-card bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden relative group" data-id="wl-5">
+<button class="remove-item-btn absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-pure-white/90 backdrop-blur-md shadow-sm text-error flex items-center justify-center hover:bg-error-container transition-colors" data-id="wl-5" data-name="iPad Air 5th Gen" title="Remove from wishlist">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-primary-fixed text-on-primary-fixed">Brand New (Sealed)</span>
+<span class="px-2 py-0.5 rounded-md text-label-sm font-label-sm bg-surface-container text-on-surface-variant font-medium">Apple M1 Chip</span>
+</div>
+<div class="w-full h-52 rounded-lg bg-surface flex items-center justify-center p-space-sm overflow-hidden mt-space-xs">
+<img class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300" data-alt="Apple iPad Air 5th Generation in Space Grey paired with Apple Pencil, floating over pure white backdrop with subtle soft shadow, studio catalogue photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6vlUZCRz59neBAXiAO-41JXAsqr_VapQSJmHz73qP6rXweTHqZeA88IBaSATJgsr7wnWXaGYQiKG80KKNT62u9jQmMrD-rNhbmOcC6thEInRC6JMPI_94PsWaQCsEbKDpMRzahGSWJmun8zvtoUA-VXcTlWjPDwSKlLA9yFlMyAra0QFRKz0OI3HXurxNOO2arBWmQ-gIi5nK0zeJr__5ORbU7g6k9o4UKxDlnhA"/>
+</div>
+<div class="flex flex-col gap-1 mt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">iPads &amp; Tablets</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">iPad Air 5th Gen</h2>
+<p class="font-body-sm text-body-sm text-muted-text">256GB Wi-Fi • Space Grey • Brand New Sealed Box</p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Price in Cedis</span>
+<p class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">GH₵ 8,500</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" data-path="cando-product-detail" href="#">
+<span>View Specs</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<button class="add-to-cart-btn w-full bg-primary hover:bg-blue-hover text-on-primary py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" data-id="wl-5" data-name="iPad Air 5th Gen (256GB)" data-price="8500">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<a class="w-full bg-whatsapp-green hover:bg-success-green text-pure-white py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20enquiring%20about%20the%20iPad%20Air%205th%20Gen%20(Brand%20New%2C%20256GB)%20for%20GH%E2%82%B5%208%2C500." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Product 6 -->
+<article class="wishlist-card bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden relative group" data-id="wl-6">
+<button class="remove-item-btn absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-pure-white/90 backdrop-blur-md shadow-sm text-error flex items-center justify-center hover:bg-error-container transition-colors" data-id="wl-6" data-name="AirPods Pro 2nd Gen" title="Remove from wishlist">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-primary-fixed text-on-primary-fixed">Brand New</span>
+<span class="px-2 py-0.5 rounded-md text-label-sm font-label-sm bg-surface-container text-on-surface-variant font-medium">USB-C MagSafe</span>
+</div>
+<div class="w-full h-52 rounded-lg bg-surface flex items-center justify-center p-space-sm overflow-hidden mt-space-xs">
+<img class="w-full h-full object-contain transform group-hover:scale-105 transition-transform duration-300" data-alt="Apple AirPods Pro 2nd Generation with MagSafe USB-C charging case open showcasing earbuds on pure light minimal surface, studio product rendering" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAMIZQ3SeKzpLRbuqVI9uE0DC7XHIpHFm_f6cG1KrKYqrhHPqUK1XPpt_Wc2EDgQEurjlXT6_Niq5c7S5oKNPthdmNbbV0S2P-HkV5WhaUJObnCiu0IDlIlnRGbCdNPPWOU2visJoAYZQlsYbicsUrkeclBHPNXfufCEGWpTCsteE6dYvKqsg3k6hqvsV3iR1PtYvMjq4A1OvMNXl02PmAqnDaofS6P6JmJbf6X6s"/>
+</div>
+<div class="flex flex-col gap-1 mt-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Audio &amp; Accessories</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">AirPods Pro 2nd Gen</h2>
+<p class="font-body-sm text-body-sm text-muted-text">Active Noise Cancellation • USB-C Case • Brand New</p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex flex-col gap-space-md">
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Price in Cedis</span>
+<p class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">GH₵ 2,200</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5" data-path="cando-product-detail" href="#">
+<span>View Specs</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<button class="add-to-cart-btn w-full bg-primary hover:bg-blue-hover text-on-primary py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" data-id="wl-6" data-name="AirPods Pro 2nd Gen USB-C" data-price="2200">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<a class="w-full bg-whatsapp-green hover:bg-success-green text-pure-white py-2.5 px-3 rounded-lg font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20enquiring%20about%20the%20AirPods%20Pro%202nd%20Gen%20(Brand%20New)%20for%20GH%E2%82%B5%202%2C200." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Dynamic Empty State (Hidden when items exist) -->
+<div class="hidden flex-col items-center justify-center text-center py-space-xl px-margin bg-pure-white rounded-2xl shadow-sm" id="wishlist-empty-state">
+<div class="w-24 h-24 rounded-full bg-surface-container flex items-center justify-center mb-space-md text-outline">
+<span class="material-symbols-outlined text-[48px]">favorite_border</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mb-space-xs">Your Wishlist Is Empty</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mb-space-lg">You haven't saved any products yet. Browse through our premium lineup of brand new and inspected pre-owned Apple devices in Ghana.</p>
+<div class="flex flex-wrap items-center justify-center gap-space-sm">
+<a class="inline-flex items-center gap-space-xs bg-primary hover:bg-blue-hover text-on-primary px-space-lg py-3 rounded-lg font-label-lg text-label-lg font-semibold transition-colors shadow-sm" data-path="cando-shop-products" href="#">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+<span>Explore All Products</span>
+</a>
+<a class="inline-flex items-center gap-space-xs bg-surface-container hover:bg-surface-container-high text-on-surface px-space-lg py-3 rounded-lg font-label-lg text-label-lg font-semibold transition-colors" data-path="cando-iphones" href="#">
+<span class="material-symbols-outlined text-[20px]">smartphone</span>
+<span>Browse iPhones</span>
+</a>
+</div>
+</div>
+<!-- "You May Also Like" Recommended Section -->
+<div class="flex flex-col gap-space-md mt-space-lg">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">You May Also Like</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Handpicked Apple devices in stock at our Accra &amp; Kumasi branches that complement your saved items.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Rec 1 -->
+<article class="bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container-high text-on-surface">UK Used</span>
+<button class="add-rec-to-wishlist w-8 h-8 rounded-full bg-surface-container hover:bg-primary-fixed text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" data-name="iPhone 15 128GB" title="Add to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="w-full h-36 rounded-lg bg-surface flex items-center justify-center p-2 my-space-xs overflow-hidden">
+<img class="w-full h-full object-contain" data-alt="Apple iPhone 15 in light pastel blue studio product rendering on clean background, crisp detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCECqRPsX9k5pNQuUp0SUp17YO71WpGlnR4xOq32LW09sU4o6TykpbtqWTIN-jlctO8gkVr-CEGBlvmqqY6w8_VWhJ4dq85jIsY1MuFqX9x3cHUv0M_mYpikstV8-I6xnbN88N78S1WpO6hOXre9WXbZxS2Ho-tGqaVzt_NMzidcqCXx69p_jW2unoAEViLbd3nBVn5CX9wcq4yf9s9rG27k8yBQYm0tEyH-19jspk"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">iPhone 15</h3>
+<p class="font-body-sm text-body-sm text-muted-text">128GB • Blue • Grade A</p>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-muted-text">Cash Price</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">GH₵ 5,600</p>
+</div>
+<button class="quick-add-btn w-9 h-9 rounded-lg bg-primary hover:bg-blue-hover text-on-primary flex items-center justify-center transition-colors shadow-sm" data-name="iPhone 15 (128GB)" data-price="5600" title="Quick Add to Cart">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</article>
+<!-- Rec 2 -->
+<article class="bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container-high text-on-surface">UK Used</span>
+<button class="add-rec-to-wishlist w-8 h-8 rounded-full bg-surface-container hover:bg-primary-fixed text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" data-name="iPhone 14 Pro 128GB" title="Add to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="w-full h-36 rounded-lg bg-surface flex items-center justify-center p-2 my-space-xs overflow-hidden">
+<img class="w-full h-full object-contain" data-alt="Apple iPhone 14 Pro in Space Black showing clean camera module on clean studio podium" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqEhy4LJDzG6bfr6gPQIwv7V4W5e6hx7ZDqK-OBlReN8xdyHb-Qc9d71T9geeu3jZWSnr09fWyvjAF3oOQ3vj9sNvMTrwfngfBHv4MbickqqAxM8Dzey1sMOHIpvOlWgKtlP_SQiLF902lYcSfoXxXVs6Lv4ukmsFS2XdaTzbjjRqQwiF1aiIcUjNaTgdxGZxmOAWLti0qJ2kJ2DO18_r1r9adKjB5r4Wq_Sptik0"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">iPhone 14 Pro</h3>
+<p class="font-body-sm text-body-sm text-muted-text">128GB • Space Black</p>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-muted-text">Cash Price</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">GH₵ 6,200</p>
+</div>
+<button class="quick-add-btn w-9 h-9 rounded-lg bg-primary hover:bg-blue-hover text-on-primary flex items-center justify-center transition-colors shadow-sm" data-name="iPhone 14 Pro (128GB)" data-price="6200" title="Quick Add to Cart">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</article>
+<!-- Rec 3 -->
+<article class="bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full text-label-sm font-label-sm font-semibold bg-primary-fixed text-on-primary-fixed">Brand New</span>
+<button class="add-rec-to-wishlist w-8 h-8 rounded-full bg-surface-container hover:bg-primary-fixed text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" data-name="Apple Watch Ultra 2" title="Add to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="w-full h-36 rounded-lg bg-surface flex items-center justify-center p-2 my-space-xs overflow-hidden">
+<img class="w-full h-full object-contain" data-alt="Apple Watch Ultra 2 with rugged titanium case and orange ocean band on tech accessory studio backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKsAvQc9h0YZUt9EqdPR9R77GAGZEcuFxamGrU6ybIhy5aJZPdwbWillKJfULzTte5mU0kitKNVApmxqcq8HqxzcKyEP1U16V8FFyZ55H0h0ec94wl4Aj8mlXW7NSRRi3Ioof_wuEbFKN8nmjpM0Y8dVdzIeOkK0U3NWSooFQVDlZSerk72LodfzUb_GUc-cMytmzwC7Loh2Qam89yrTpQ6tIxphfrK0RFyurTTcI"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">Apple Watch Ultra 2</h3>
+<p class="font-body-sm text-body-sm text-muted-text">49mm Titanium • Sealed</p>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-muted-text">Cash Price</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">GH₵ 8,900</p>
+</div>
+<button class="quick-add-btn w-9 h-9 rounded-lg bg-primary hover:bg-blue-hover text-on-primary flex items-center justify-center transition-colors shadow-sm" data-name="Apple Watch Ultra 2" data-price="8900" title="Quick Add to Cart">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</article>
+<!-- Rec 4 -->
+<article class="bg-pure-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full text-label-sm font-label-sm font-semibold bg-primary-fixed text-on-primary-fixed">Brand New</span>
+<button class="add-rec-to-wishlist w-8 h-8 rounded-full bg-surface-container hover:bg-primary-fixed text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" data-name="MacBook Pro 14 M3" title="Add to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="w-full h-36 rounded-lg bg-surface flex items-center justify-center p-2 my-space-xs overflow-hidden">
+<img class="w-full h-full object-contain" data-alt="Apple MacBook Pro 14-inch Space Black featuring Liquid Retina XDR screen on minimalist desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvERWQoq92ActUZDKD0wkQe2BKmaBLopqlFxbgNWqI0n4F6VsCvJLdme4I-qKmBpsoDc2ErQDlPkMjjXvNSEZgmHVWy_OrwtZzkAE2e_XzwJ7PLr0M_NLjT1sRENfh_YqaQiskooKmZlNimiYeB7kPBAiNzoZCgFDfDIGvDGykXCY_o60PsiJ4dW906VX9GhmUnSezb_153QgtF46nSz78rriMUNh1oIs8m9dL4Uc"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">MacBook Pro 14" M3</h3>
+<p class="font-body-sm text-body-sm text-muted-text">512GB SSD • 8GB RAM</p>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<div>
+<span class="font-label-sm text-label-sm text-muted-text">Cash Price</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">GH₵ 17,500</p>
+</div>
+<button class="quick-add-btn w-9 h-9 rounded-lg bg-primary hover:bg-blue-hover text-on-primary flex items-center justify-center transition-colors shadow-sm" data-name="MacBook Pro 14 M3" data-price="17500" title="Quick Add to Cart">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+<!-- Conversion WhatsApp Support Banner -->
+<div class="w-full bg-on-surface text-pure-white rounded-2xl p-space-lg md:p-space-xl flex flex-col lg:flex-row items-center justify-between gap-space-lg shadow-md relative overflow-hidden">
+<!-- Subtle ambient gradient circle -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-primary/20 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm max-w-2xl relative z-10 text-center lg:text-left">
+<div class="inline-flex items-center gap-space-xs bg-pure-white/10 px-space-sm py-1 rounded-full text-label-sm font-label-sm text-primary-fixed-dim w-fit mx-auto lg:mx-0">
+<span class="material-symbols-outlined text-[15px] text-whatsapp-green">support_agent</span>
+<span>LIVE TECH ADVISORS IN ACCRA &amp; KUMASI</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold tracking-tight text-pure-white">Need Help Choosing Your Next Device?</h2>
+<p class="font-body-md text-body-md text-surface-variant">Not sure which model or condition fits your budget? Speak directly with CANDO specialists on WhatsApp for live device photos, battery health verification, swap valuation, and installment plans.</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm w-full lg:w-auto relative z-10">
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-lg py-3.5 rounded-xl font-label-lg text-label-lg font-semibold transition-all hover:scale-[1.02] shadow-sm" href="https://wa.me/233257174242?text=Hello%20CANDO%2C%20I%20am%20reviewing%20my%20Wishlist%20and%20would%20like%20guidance%20on%20pricing%20and%20availability." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat With CANDO (+233 25 717 4242)</span>
+</a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs bg-pure-white/10 hover:bg-pure-white/20 text-pure-white px-space-md py-3.5 rounded-xl font-label-lg text-label-lg font-semibold transition-colors" data-path="cando-contact" href="#">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Contact Customer Care</span>
+</a>
+</div>
+</div>
+<!-- Trust & Verification Badges -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-md py-space-sm">
+<div class="flex items-center gap-space-sm p-space-md bg-pure-white rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">100% Genuine</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Authentic Apple hardware</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-md bg-pure-white rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">published_with_changes</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Instant Phone Swap</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Trade in old phone in minutes</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-md bg-pure-white rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Express Delivery</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Same-day across Accra &amp; Kumasi</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-md bg-pure-white rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">security</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Trusted Warranty</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tested with return guarantee</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+    (function() {
+      // Keys
+      const STORAGE_KEY_WISHLIST = 'cando_wishlist_items';
+      const STORAGE_KEY_CART = 'cando_cart_items';
+
+      // Default sample items
+      const initialWishlist = [
+        { id: 'wl-1', name: 'iPhone 16 Pro Max', price: 15500 },
+        { id: 'wl-2', name: 'iPhone 15 Pro Max', price: 9500 },
+        { id: 'wl-3', name: 'iPhone 14 Pro Max', price: 7200 },
+        { id: 'wl-4', name: 'MacBook Air M2', price: 10500 },
+        { id: 'wl-5', name: 'iPad Air 5th Gen', price: 8500 },
+        { id: 'wl-6', name: 'AirPods Pro 2nd Gen', price: 2200 }
+      ];
+
+      // Retrieve or Initialize
+      let currentWishlist = JSON.parse(localStorage.getItem(STORAGE_KEY_WISHLIST) || 'null');
+      if (!currentWishlist) {
+        currentWishlist = initialWishlist;
+        localStorage.setItem(STORAGE_KEY_WISHLIST, JSON.stringify(currentWishlist));
+      }
+
+      const gridEl = document.getElementById('wishlist-grid');
+      const emptyStateEl = document.getElementById('wishlist-empty-state');
+      const countBadge = document.getElementById('wishlist-count-badge');
+      const clearModal = document.getElementById('clear-modal');
+      const clearModalContent = document.getElementById('clear-modal-content');
+      const toastContainer = document.getElementById('toast-container');
+
+      function showToast(message, type = 'success') {
+        const toast = document.createElement('div');
+        toast.className = `px-space-md py-3 rounded-lg shadow-lg text-pure-white font-label-lg text-label-lg flex items-center gap-2 transform transition-all duration-300 translate-y-4 opacity-0 pointer-events-auto ${type === 'success' ? 'bg-on-surface' : 'bg-error'}`;
+        toast.innerHTML = `
+          <span class="material-symbols-outlined text-[20px] ${type === 'success' ? 'text-whatsapp-green' : 'text-pure-white'}">${type === 'success' ? 'check_circle' : 'info'}</span>
+          <span>${message}</span>
+        `;
+        toastContainer.appendChild(toast);
+
+        requestAnimationFrame(() => {
+          toast.classList.remove('translate-y-4', 'opacity-0');
+        });
+
+        setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-2');
+          setTimeout(() => toast.remove(), 300);
+        }, 3200);
+      }
+
+      function updateUI() {
+        const count = currentWishlist.length;
+        if (countBadge) {
+          countBadge.textContent = `${count} Saved Item${count === 1 ? '' : 's'}`;
+        }
+
+        // Header active icon badge sync
+        const headerBadge = document.querySelector('[data-path="cando-wishlist"] span:last-child');
+        if (headerBadge) {
+          headerBadge.textContent = count;
+          headerBadge.style.display = count > 0 ? 'flex' : 'none';
+        }
+
+        if (count === 0) {
+          if (gridEl) gridEl.classList.add('hidden');
+          if (emptyStateEl) {
+            emptyStateEl.classList.remove('hidden');
+            emptyStateEl.classList.add('flex');
+          }
+        } else {
+          if (gridEl) gridEl.classList.remove('hidden');
+          if (emptyStateEl) {
+            emptyStateEl.classList.add('hidden');
+            emptyStateEl.classList.remove('flex');
+          }
+        }
+      }
+
+      function removeItem(id, itemName) {
+        currentWishlist = currentWishlist.filter(item => item.id !== id);
+        localStorage.setItem(STORAGE_KEY_WISHLIST, JSON.stringify(currentWishlist));
+
+        const card = document.querySelector(`[data-id="${id}"]`);
+        if (card) {
+          card.classList.add('transition-all', 'duration-300', 'scale-90', 'opacity-0');
+          setTimeout(() => {
+            card.remove();
+            updateUI();
+          }, 300);
+        } else {
+          updateUI();
+        }
+
+        showToast(`${itemName || 'Device'} removed from wishlist.`);
+      }
+
+      function addToCart(name, price) {
+        let cart = JSON.parse(localStorage.getItem(STORAGE_KEY_CART) || '[]');
+        cart.push({ name, price, addedAt: new Date().toISOString() });
+        localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(cart));
+
+        // Update shell cart badge
+        const cartBadge = document.querySelector('[data-path="cando-shopping-cart"] span:last-child');
+        if (cartBadge) {
+          const currentCount = parseInt(cartBadge.textContent || '0', 10);
+          cartBadge.textContent = currentCount + 1;
+        }
+
+        showToast(`Added "${name}" to your Cart!`);
+      }
+
+      // Delegate card clicks
+      if (gridEl) {
+        gridEl.addEventListener('click', (e) => {
+          const removeBtn = e.target.closest('.remove-item-btn');
+          if (removeBtn) {
+            e.preventDefault();
+            const id = removeBtn.getAttribute('data-id');
+            const name = removeBtn.getAttribute('data-name');
+            removeItem(id, name);
+            return;
+          }
+
+          const cartBtn = e.target.closest('.add-to-cart-btn');
+          if (cartBtn) {
+            e.preventDefault();
+            const name = cartBtn.getAttribute('data-name');
+            const price = cartBtn.getAttribute('data-price');
+            addToCart(name, price);
+            return;
+          }
+        });
+      }
+
+      // "Move All to Cart"
+      const moveAllBtn = document.getElementById('move-all-btn');
+      if (moveAllBtn) {
+        moveAllBtn.addEventListener('click', () => {
+          if (currentWishlist.length === 0) {
+            showToast('Your wishlist is empty!', 'error');
+            return;
+          }
+          let cart = JSON.parse(localStorage.getItem(STORAGE_KEY_CART) || '[]');
+          currentWishlist.forEach(item => {
+            cart.push({ name: item.name, price: item.price });
+          });
+          localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(cart));
+
+          // Update shell cart badge
+          const cartBadge = document.querySelector('[data-path="cando-shopping-cart"] span:last-child');
+          if (cartBadge) {
+            cartBadge.textContent = cart.length;
+          }
+
+          showToast(`Moved all ${currentWishlist.length} devices to your Cart!`);
+        });
+      }
+
+      // Clear Wishlist Modal handlers
+      const openClearModalBtn = document.getElementById('open-clear-modal-btn');
+      const cancelClearBtn = document.getElementById('cancel-clear-btn');
+      const confirmClearBtn = document.getElementById('confirm-clear-btn');
+
+      function openModal() {
+        if (currentWishlist.length === 0) {
+          showToast('Wishlist is already empty', 'error');
+          return;
+        }
+        clearModal.classList.remove('hidden');
+        clearModal.classList.add('flex');
+        requestAnimationFrame(() => {
+          clearModalContent.classList.remove('scale-95', 'opacity-0');
+        });
+      }
+
+      function closeModal() {
+        clearModalContent.classList.add('scale-95', 'opacity-0');
+        setTimeout(() => {
+          clearModal.classList.add('hidden');
+          clearModal.classList.remove('flex');
+        }, 200);
+      }
+
+      if (openClearModalBtn) openClearModalBtn.addEventListener('click', openModal);
+      if (cancelClearBtn) cancelClearBtn.addEventListener('click', closeModal);
+      clearModal.addEventListener('click', (e) => {
+        if (e.target === clearModal) closeModal();
+      });
+
+      if (confirmClearBtn) {
+        confirmClearBtn.addEventListener('click', () => {
+          currentWishlist = [];
+          localStorage.setItem(STORAGE_KEY_WISHLIST, JSON.stringify([]));
+          if (gridEl) gridEl.innerHTML = '';
+          closeModal();
+          updateUI();
+          showToast('Wishlist has been cleared.');
+        });
+      }
+
+      // Recommended section interaction
+      document.querySelectorAll('.quick-add-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-name');
+          const price = btn.getAttribute('data-price');
+          addToCart(name, price);
+        });
+      });
+
+      document.querySelectorAll('.add-rec-to-wishlist').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-name');
+          showToast(`"${name}" is already in stock. Check shop details!`);
+        });
+      });
+
+      // Initial render sync
+      updateUI();
+    })();
+  </script>
+</div></main><aside class="fixed bottom-6 right-6 z-50 flex items-center"><a aria-label="Chat with CANDO on WhatsApp" class="flex items-center gap-space-xs bg-whatsapp-green hover:bg-success-green text-pure-white px-space-md py-3 px-4 rounded-full shadow-[0_4px_16px_rgba(17,17,17,0.18)] transition-transform hover:scale-105 active:scale-95 duration-200" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[24px]">chat</span><span class="font-label-lg text-label-lg font-semibold tracking-wide pr-1">Chat with Us</span></a></aside><footer class="w-full bg-pure-white shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="CANDO Tech Logo with Blue Swoosh" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjJ35WktjArv7R-0TTogRoEuFqH5RdtfMXaD8trqJCFc_aooA34vk4ZWE9AcWsJR7PobmZoBjw6Fi55HTdFgGQLxql662YwNUNRyKqHj-LVA0_UZKocbaSXWW6WEjFGCcyw7GPpJCm_NKRGStmGI-OTECvjX0r3liaBx1UMmS8K55UTi36hUNe2QSyWpilWg3CX5yweHdUfKoxQWJEw7VaxDRoVX1qqiY0SoefmrXNQeBZ56CYGIYm"/><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">CANDO</span></div><p class="font-label-lg text-label-lg text-primary font-semibold tracking-wide">Buy. Swap. Upgrade.</p><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Ghana's independent technology destination for genuine iPhones, MacBooks, iPads, and genuine Apple accessories with trusted warranty.</p><div class="flex items-center gap-space-sm mt-space-xs"><span class="material-symbols-outlined text-whatsapp-green text-[20px]">verified_user</span><span class="font-label-sm text-label-sm text-on-surface font-medium">Verified Apple Devices &amp; Accessories</span></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Quick Links</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-home" href="#">Home Overview</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-shop-products" href="#">All Inventory &amp; Deals</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-iphones" href="#">iPhones (Brand New &amp; Used)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-apple-products" href="#">MacBooks, iPads &amp; Audio</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-about-us" href="#">About CANDO</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-primary font-semibold transition-colors" data-path="cando-faqs" href="#">Frequently Asked Questions (FAQs)</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Customer Services</h3><ul class="flex flex-col gap-space-sm"><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-swap-your-phone" href="#">Swap Your Phone (Valuation)</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-installment-plans" href="#">Flexible Installment Plans</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-contact" href="#">Contact &amp; Support Hub</a></li><li class="h-11 flex items-center"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cando-order-tracking" href="#">Delivery &amp; Order Enquiries</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Contact &amp; Visit</h3><div class="flex flex-col gap-space-md"><a class="flex items-start gap-space-sm group" href="https://wa.me/233257174242" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-whatsapp-green mt-0.5 text-[20px]">chat</span><div><p class="font-label-md text-label-md text-on-surface-variant">WhatsApp &amp; Calls</p><p class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors font-semibold">+233 25 717 4242</p></div></a><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">location_on</span><div><p class="font-label-md text-label-md text-on-surface-variant">Storefront &amp; Hub</p><p class="font-body-sm text-body-sm text-on-surface">Accra &amp; Kumasi, Ghana</p></div></div><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant mt-0.5 text-[20px]">schedule</span><div><p class="font-label-md text-label-md text-on-surface-variant">Business Hours</p><p class="font-body-sm text-body-sm text-on-surface">Mon – Sat: 8:30 AM – 7:00 PM</p></div></div></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left"><p class="font-label-md text-label-md text-on-surface-variant">© 2026 CANDO. All Rights Reserved. Ghana's Premier Apple Destination.</p><div class="flex items-center gap-space-md text-label-md font-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-success-green">security</span>GH₵ Mobile Money &amp; Cash Accepted</span></div></div></div></footer></body></html>

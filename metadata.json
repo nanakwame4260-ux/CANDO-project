@@ -1,0 +1,6 @@
+{
+  "name": "CANDO Ghana",
+  "description": "Ghana's trusted destination for brand-new, UK-used, and Ghana-used iPhones, MacBooks, iPads, phone swaps, and flexible installment plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
